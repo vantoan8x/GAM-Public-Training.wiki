@@ -10,7 +10,7 @@ To define a View/Template object.
 		// ctx: is the context Object the user pass into the template.
 		// extra: is the extra Object the user pass into the template in mode sen multimail.
 		`
-			Write your View/Template here!
+			Write your HTML View/Template here!
 		`;
 	}
 
