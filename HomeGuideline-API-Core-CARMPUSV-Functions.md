@@ -1,0 +1,342 @@
+```
+// Example of a PipeLine structure
+[
+    "/api/route/path/",
+
+    [
+        `<funcLabel>A.functionName(pipeInput) > outputKey: Param1: Param2: subParam31, subParam32`,
+        `<funcLabel>A.functionName(pipeInput) > outputKey: Param1: Param2: subParam31, subParam32`
+    ],
+
+    { 
+        "key1": "config1"
+        "key2": "config2",
+        "name": "Name of this PipeLine"
+    },
+
+    "pipeLineName_InOtherWay"
+]
+
+```
+
+### How to use API Core CARMPUSHVK (Common, Controller, Route, Model, Util, Service, View, Config, Hook, context Param) Functions:
+
+- **C**: used for functions defined in linked Controller.
+- **A**: used for functions included by config (Controller, Route config) from Core Common function.
+- **R**: used for functions defined in linked Route.
+- **M**: used for functions defined in linked Model.
+- **P**: used for object in Param/Req when pipeline functions called.
+- **U**: used for function in Util.
+- **S**: used for function in Service.
+- **H**: used for function in Hook.
+- **V**: used for function in View.
+- **K**: used for Config Object.
+- **Req**: used for Param Input, when Input flow is asterisk *.
+
+
+***
+
+### Some Common function A (usually used to verify model field).
+- **A.autoId()**: auto create new Mongo Id obejct.
+- **A.autoIncrease: model)**: auto increase this key value.
+- **A.autoHash(length = 8)**: auto generat hash string with length.
+- **A.isIdString()**: check if a Mongo ID String, return string Id.
+- **A.isString(min = -1, max = -1)**: check if val is String, max: maximum length, min: minimum length.
+- **A.isPath(val)**: check if val is File/Folder path.
+- **A.isDate()**: check if val is Date, return Date type.
+- **A.isNow()**: get current Date Time.
+- **A.isTime()**: check if val is Time hh:mm:ss or number, 01h01m01s = (01 * 3600) + (01 * 60) + 01 = 3661, return Number, mili-second is point decimal.
+- **A.isPhone()**: check if val is Phone format +xxxxxxxx (6-14 digit), return String Phone value.
+- **A.isEmail()**: check if val is Email format, return String value.
+- **A.isPassword(pass, MinLength, encode)**: check if val is Password format, return String value.
+- **A.isNumber(min, max)**: check if val is Decimal number, in range of (min, max) if any side defined, return Number value.
+- **A.isInteger(min, max)**: check if val is Integer number, in range of (min, max) if any side defined, return Integer value.
+- **A.isBoolean()**: check if val is Boolean format, true or false, return Boolean value.
+- **A.isArrayIds()**: check if val is Array contain all Id string, return Array if Id String value.
+- **A.isArray()**: check if val is Array format, return Array value.
+- **A.isObject()**: check if val is Object format, return Object value.
+- **A.isNumberEnum(...arrs)**: check if val is Number Enumeration, list on the rest parameters, return Number value.
+- **A.isStringEnum(...arrs)**: check if val is String Enumeration, list on the rest parameters, return String value.
+- **A.isEnumArray(vals, ...arrs)**: check if vals contains Number/String Enumeration, list on the rest parameters, return vals value.
+- **A.isNumberEnumArray(vals, ...arrs)**: check if vals contains Number Enumeration, list on the rest parameters, return vals value.
+- **A.isStringEnumArray(vals, ...arrs)**: check if vals contains String Enumeration, list on the rest parameters, return vals value.
+- **A.isEnum(...arrs)**: check if val is Number/String Enumeration, list on the rest parameters, return val value.
+- **A.isRegex(regex)**: check if val matched regex expression, return String value.
+- **A.isAlpha(min = -1, max = -1)**: check if alpha string.
+- **A.isAlphaNumeric(min = -1, max = -1)**: check if alpha string or numeric.
+- **A.isHexa()**: check if it is hexadecimal number.
+- **A.isUserName()**: check if it is username.
+- **A.isCommitMessage()**: check if it is git commit message.
+- **A.isGitBranch()**: check if it is git name.
+- **A.isIP()**: check if ip address.
+- **A.isMAC()**: check if MAC address.
+- **A.isURL()**: check if is url.
+- **A.isDomain()**: check if is domain.
+- **A.isHost()**: check if is Host(domain/ip:port).
+- **A.isPort()**: check if is port.
+- **A.isRandom(min, max, floor = false)**: Randomize a number from min to max, floor is flag to cut to interger.
+- **A.noneCheck()**: don't/ignore check.
+
+_note: when those function failed checked, it return undefined value._
+
+
+***
+
+### Some Common function A (usually used to interract with pipe flow).
+#### Adjust Object
+- **A.mixObject: model : obj** : create new object from obj defination, and verify with model (if specific).
+- **A.modifyObject: obj:  ...keys** : same as verifyInput, but dont use model verify.
+- **A.shadowObject: ...objs** : shadow one sub-key level all objs object.
+- **A.mergeObject: obj0: ...obj1** : merge one sub-key level all objN into obj0.
+- **A.mergeFreeObject: obj0: ...obj1** : merge all key, subkey in objN into obj0.
+
+- **A.trimObject: obj: trimEmptyString=true: trimEmptyObject=true** : remove all empty key-path value.
+- **A.flatObject: obj: maxLevel=0** : flat all object and sub object to one level array.
+- **A.allKeyObject: obj: maxLevel=0** : get all object/subobject (maxLevel <= 0) key into an array.
+- **A.allValueObject: obj: maxLevel=0** : get all object/subobject (maxLevel <= 0) value into an array.
+
+
+- **A.selectObject: objs: keyPath: value: matchKeyName='match': restKeyName='rest'** : select objs in array/pipeData by keyPath-value, return object.
+- **A.groupObject: objs: keyPath: restKeyName=rest'**: group objs in array/pipeData by keyPath-value, return object.
+- **A.verifyObject: model: obj** : verify object structure with defined model structure.
+- **A.unifyObject: obj** : Unified object for remove all duplicated object in array inside input object/pipeData.
+- **A.uniquizedObject: obj** : Uniquized all ObjectId string to ObjectId.
+- **A.deUniquizedObject: obj** : Deuniquized all ObjectId to ObjectId string.
+- **A.transArrayToObject: keyPath: arrs** : transform array to object by keypath.
+
+
+#### Object Function
+- **A.getKObject: keyPath** : get/gather object by keypath.
+- **A.copyKObject: ... : fromkey: toKey : ...** : copy key in object, unreturned result.
+- **A.moveKObject: ... : fromkey: toKey : ...** : move key in object, unreturned result.
+- **A.deleteKObject: ...keyPaths** : delete key in object, no result.
+- **A.removeKObject: arrs: keySearch: matchedValue** : delete object in arrs when keySearch matched with matchedValue, unreturned result.
+- **A.cloneObject: fromKey: toKey** : clone to new object.
+
+
+#### Object Sort
+- **A.sortObject: obj: keyPath: ascending=true** : Sort list array/object key obj as stringed-type item.
+- **A.sortNumberObject: arrs: keyPath: ascending=true** : Sort list array arrs as numbered-type item.
+
+
+#### Object Condition
+- **A.assertObject: obj: typeAndOr: condictions: failedObject** : assert value by condiction, type is only or/and operand, if the result is failed, flow will be stoped and return failedObject.
+- **A.checkObject: obj: typeAndOr: condictions: successObject: failedObject** : check the condictions with typeAndOr, then return successObject or failedObject matching with the result of checking.
+- **A.caseObject: obj: ...optObjs** : check the condiction matching with optObjs, optObj defined as pair of (value: object).
+- **A.typeObject: obj: mustBeType** : check object must be type such as: string, array, object, empty, emptyString, emptyArray, emptyObject, null, undefined, boolean, number, int/integer, float/double, date, exist.
+
+
+
+#### Calculate
+- **A.calculate: ops: ...number** : calculate the list param, ops is the operator param. -> return number.
+- **A.calculates: ops: ...numbers** : calculate the list param, ops is the operator param. -> return array.
+Operator should be, + - * / % ^ << >> | max min ceil floor log exp sqrt rt.
+
+
+
+#### Utilites
+- **A.generateUniqueID: randLength=48: embededString** :
+- **A.profilingStamp: name: timeIn** : Calculate profiling time of a name.
+- **A.printObject: fromKey: toKey** : print object content to console, no result
+- **A.jsScript: objContext: jsScript** : Run script in context objContext global.
+- **A.sleep: second** : sleep in seconds.
+- **A.pause:** : pause application and wait for user action.
+- **A.pipeRoute: pipeName** : include another route by pipeName into this pipe line to run.
+- **A.decodeControlLetter: pipeLineName** : call another pipe function.
+- **A.responseObject: code=200: obj={}: returnRaw=false: forceStop=false** : Return object to client.
+
+#### String Function
+- **A.joinString: joinLetter: ...strings** :
+- **A.joinWrapString: joinLetter: BeforeLetter: AfterLetter: ...strings** :
+- **A.splitString: splitLetter: ...strings** :
+- **A.replaceString: stringParam: searchString: replaceString** :
+- **A.formatString: formatString: ...params** : return format/replace string '{{index|name}}', return new string.
+
+
+#### Role, Feature Checking
+- **A.checkPermission: model='role': idKeyName='roleId': ...permissionKeys** : Check user role in Param.user[idKeyName] with list of permissionKeys.
+- **A.checkRole: model: modelIdName: roleModel: ...keys** : Check user access resource by role base.
+- **A.checkFeature: model: modelIdName: ...keys** : check the feature is enable or not.
+- **A.checkCompanyFeature: ...keys** : check company feature enable or not.
+- **A.getView: viewName: extras** : get html view of a defination view.
+
+
+#### Tree Cache
+- **A.setTreeCacheValue: group: keyPath: value: expired** : set cached object in tree save-model.
+- **A.getTreeCacheValue: group: keyPath: cached=true** : get cached object in tree save-model.
+
+
+#### Cache Object
+- **A.getDBCachedObject: modelName: id: unCached=false: exFilter** : get cached object of from db object.
+- **A.setCacheObject: model: key: obj: expired** :
+- **A.getCacheObject: model: key** :
+- **A.setKValue: key: val: expired** :
+- **A.getKValue: key** :
+
+
+#### Adjust Object I/O
+- **A.verifyInput: collectionName: ...keys** : 'key-' to remove this key, 'key' or 'key+' to keep this result key, 'key!' to require user must sent to server. Used with model record-type verify.
+- **A.refactorOutput: bodyData: ...keys** : same as verifyInput param, but dont valid 'key!'.
+
+
+#### Database Raw Object
+- **A.getDBObject: colName: filter** : get database object with filter.
+- **A.setDBObject: colName: object** : set new object into database.
+- **A.updateDBObject: colName: object: keyName: mustCreate=false** : update (or create new) object into database.
+
+
+#### Insert One
+- **A.insertOne: collectionName: obj: hasReturn=true** : insert item (obj or pipeData) into Database, hasReturn to return the created item from database.
+- **A.insertOneWIndex: srcCollection: localField: foreignField: targetCollection: groupField: obj** :
+
+#### Insert Many
+- **A.insertMany: collectionName: objs** : insert many items (objs or pipeData) into Database.
+- **A.insertManyWIndex: srcCollection: localField: foreignField: targetCollection: groupField: objs** :
+
+#### Find One
+- **A.findById: collectionName: idKey='_id'** : find item in database, idKey is key of object '$match' filter.
+- **A.findByIdWIndex: routeSrcField: foreignField: targetCollection: groupField: routeTargetField** :
+
+#### Find many
+- **A.findMany: collectionName: groupByKey: exMatchFilter** : find many items in database, exMatchFilter is key of object '$match' filter.
+- **A.findManyWIndex: routeSrcField: foreignField: targetCollection: groupField** :
+
+#### Update One
+- **A.updateById: collectionName: idKey='_id': updateData={}: mergeOpt=false** : update item in database, idKey is key of object '$match' filter.
+- **A.updateByIdWIndex: routeSrcField: foreignField: targetCollection: groupField: routeTargetField: filterKey="_id", updatedData={}** :
+
+#### Update Many
+- **A.updateMany: collectionName: idKey='_id': updateData={}: mergeOpt=false: exMatchFilter** : update many items in database, exMatchFilter is key of object '$match' filter
+- **A.updateManyWIndex: routeSrcField: foreignField: targetCollection: groupField: routeTargetField: filterKey='_id': updateData={}** :
+
+#### Delete One
+- **A.deleteById: collectionName: idKey='_id': hardDelete=true** : delete item in database, idKey is key of object '$match' filter.
+- **A.deleteByIdWIndex: routeSrcField: foreignField: targetCollection: groupField: routeTargetField: hardDelete=true: filterKey='_id'** :
+
+#### Delete Many
+- **A.deleteMany: collectionName: key="_id": hardDelete=true: exMatchFilter** : delete many items in database, exMatchFilter is key of object '$match' filter
+- **A.deleteManyWIndex: routeSrcField: foreignField: targetCollection: groupField: routeTargetField: hardDelete=true: filterKey='_id'** :
+
+#### Find/Delete All
+- **A.findAll: collectionName** : find all items in database collection;
+- **A.deleteAll: collectionName** : delete all items in database collection;
+
+#### Mongo Commmon
+- **A.ID: id** :
+- **A.aggregate: collectionName: ... : queryCmds : ...** :
+- **A.populate: ... : collectionName: localField: foreignField='_id': '+/-': projectKeys : ...** :
+
+
+#### Mongo Commmon
+- **A.useAdminDB: useAdmin=true** :
+- **A.useDatabase: dbName='commondb'** :
+
+
+***
+
+### File API
+#### File Interract
+- **A.writeFile: filePath: fileContent: override=true** :
+- **A.readFile: filePath: mode='stream': defValue** : read file in location.
+- **A.pipeFile: filePath: defValue** : pipe file from location ($Res/ : for Resource folder in root src).
+- **A.readFolder: filePath: recursive=false** : : or listFolder are same).
+- **A.copyFile: fromPath: toPath: recursive=true: removeSource=false** :
+- **A.moveFile: fromPath: toPath: recursive=true** :
+- **A.deleteFile: fromPath: recursive=true** :
+- **A.fileInfor: fromPath: toPath** :
+- **A.checkFileExist: fromPath: isFile** :
+- **A.fileComponent: filepath** : plit filepath to component (ext, name, base, path).
+
+
+#### File Zip
+- **A.zipFile: fromPath: toPath: password=''** :
+- **A.unZipFile: fromPath: toPath: password=''** :
+
+#### File System
+- **A.chmodFile: fromPath: mode: recursive=false** :
+- **A.chownFile: fromPath: user: group: recursive=false** :
+
+
+***
+
+#### Shell System Script
+- **A.shellExec: cmd: showLog=true** : Run system command.
+
+
+***
+
+#### Git File API
+- **A.gitShell: replaceObject: cmd: ...params** : call git shell for checking push, pull.
+- **A.getKeyFinger: keyData** : get SSH Finger from string, or file.
+
+
+***
+
+### Cache, UDP SendMessage
+
+- **A.sendUDPMessage: udpData** : send UDP message (string message) to host:port target, see udpData below.
+- **A.sendMessage: udpData** : same as A.sendUDPMessage:udpData, see udpData below.
+- **A.quickSendUDP: ip: port** : data: Quickly send UDP Message.
+- **A.sendCacheMessage: msg: host: port: udpTypeVersion** : send Cache message (string msg) to host:port target.
+- **CacheParam.sendMessage: msg: host: port: udpTypeVersion** : save as A.sendCacheMessage.
+
+```
+udpData = {
+	data		: msg,
+	ip		: host,
+	port		: port,
+	udp		: udpType,
+	config		: config,
+	sender		: fromSender,
+	broadcast	: broadcast,
+	compressed	: compressed
+}
+```
+
+***
+
+### Password function, let enable (route/controller).config.imCodec to use those below function.
+- **A.createPassword: password** : create encoded password used to save to DB, return encoded string password.
+- **A.checkPassword: password: encodedPassword** : check password matched with encoded password.
+
+***
+
+### Chat send message, let enable (route/controller).config.imChat
+- **Req.func.sendMessage: eventType: users: data** : send chat message to specific list users Id.
+
+
+***
+
+### Send HTTP request to server
+- **A.setReqTimeout: timeout** : Set request timeout in second to extend duration of current connection.
+- **A.sendDataSync: method: serverUrl: data: header: callback** : send message to server URL, using with sync/await or callback still support both. Remember enable imHTTP config.
+- **A.downloadRangeData: method: serverUrl: data: header: type='json'** :
+- **A.handleBodyData: config** : handle request body (auto parse).
+- **A.parseBodyData: config: header** : parse request body.
+- **A.setCookie: obj: hasEncoded=true** : setcookie value to response to client.
+
+
+***
+
+### Send SMS, Mail function
+- **A.sendSMS: from: to: content** : Send SMS to a phone number via esms.vn service provider.
+- **A.sendVoiceSMS: from: to: code** : Send Voice SMS to a phone number via esms.vn service provider.
+- **A.sendMultiMail: mailData: mailToList: mailToKey='email': sendIntact=false** : Send mail to multiple users with process template for every user in mailToList.
+- **A.sendMail: mailData: sendIntact** : send mail, it cache on database, then send via mail queue.
+	- ref: sender: https://github.com/guileen/node-sendmail/blob/master/examples/attachmentFile.js
+	- ref: transport: https://nodemailer.com/message/
+	- ref: transport: https://nodemailer.com/message/attachments/
+
+
+***
+
+### Push Message
+- **Req.func.pushMessage: listUsers: data: sendIntact** : send FCM push notification to list of userId or device FCM token.
+	- ref: https://firebase.google.com/docs/cloud-messaging/concept-options
+	- ref: https://firebase.google.com/docs/cloud-messaging/http-server-ref
+
+
+***
+
+### Doing Agent Task
+- **A.startAgentTask: reqObj: config** : start doing Agent command task.
