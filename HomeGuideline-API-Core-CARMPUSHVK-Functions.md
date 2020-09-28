@@ -194,11 +194,11 @@ Operator should be, + - * / % ^ << >> | max min ceil floor log exp sqrt rt.
 - **A.insertManyWIndex: srcCollection: localField: foreignField: targetCollection: groupField: objs** :
 
 #### Find One
-- **A.findById: collectionName: idKey='_id'** : find item in database, idKey is key of object '$match' filter.
+- **A.findById: collectionName: idKey='_id'** : find item in database, idKey is key or object of object '$match' filter.
 - **A.findByIdWIndex: routeSrcField: foreignField: targetCollection: groupField: routeTargetField** :
 
 #### Find many
-- **A.findMany: collectionName: groupByKey: exMatchFilter** : find many items in database, exMatchFilter is key of object '$match' filter.
+- **A.findMany: collectionName: key: groupByKey** : find many items in database, key is key or object of object '$match' filter.
 - **A.findManyWIndex: routeSrcField: foreignField: targetCollection: groupField** :
 
 #### Update One
@@ -206,7 +206,7 @@ Operator should be, + - * / % ^ << >> | max min ceil floor log exp sqrt rt.
 - **A.updateByIdWIndex: routeSrcField: foreignField: targetCollection: groupField: routeTargetField: filterKey="_id", updatedData={}** :
 
 #### Update Many
-- **A.updateMany: collectionName: idKey='_id': updateData={}: mergeOpt=false: exMatchFilter** : update many items in database, exMatchFilter is key of object '$match' filter
+- **A.updateMany: collectionName: key='_id': updateData={}: mergeOpt=false** : update many items in database, key is key of object '$match' filter
 - **A.updateManyWIndex: routeSrcField: foreignField: targetCollection: groupField: routeTargetField: filterKey='_id': updateData={}** :
 
 #### Delete One
@@ -214,7 +214,7 @@ Operator should be, + - * / % ^ << >> | max min ceil floor log exp sqrt rt.
 - **A.deleteByIdWIndex: routeSrcField: foreignField: targetCollection: groupField: routeTargetField: hardDelete=true: filterKey='_id'** :
 
 #### Delete Many
-- **A.deleteMany: collectionName: key="_id": hardDelete=true: exMatchFilter** : delete many items in database, exMatchFilter is key of object '$match' filter
+- **A.deleteMany: collectionName: key="_id": hardDelete=true** : delete many items in database, key is key or object of object '$match' filter
 - **A.deleteManyWIndex: routeSrcField: foreignField: targetCollection: groupField: routeTargetField: hardDelete=true: filterKey='_id'** :
 
 #### Find/Delete All
