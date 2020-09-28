@@ -107,8 +107,8 @@ _note: when those function failed checked, it return undefined value._
 
 #### Object Function
 - **A.getKObject: keyPath** : get/gather object by keypath.
-- **A.copyKObject: ... : fromkey: toKey : ...** : copy key in object, unreturned result.
-- **A.moveKObject: ... : fromkey: toKey : ...** : move key in object, unreturned result.
+- **A.copyKObject: ... : fromkey, toKey : ...** : copy key in object, unreturned result.
+- **A.moveKObject: ... : fromkey, toKey : ...** : move key in object, unreturned result.
 - **A.deleteKObject: ...keyPaths** : delete key in object, no result.
 - **A.removeKObject: arrs: keySearch: matchedValue** : delete object in arrs when keySearch matched with matchedValue, unreturned result.
 - **A.cloneObject: fromKey: toKey** : clone to new object.
