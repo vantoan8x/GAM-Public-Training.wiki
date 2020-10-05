@@ -154,6 +154,8 @@ Operator should be, + - * / % ^ << >> | max min ceil floor log exp sqrt rt.
 
 
 #### Role, Feature Checking
+- **A.grantToken: token: permission: expired** : Grant token access for a permission string key, in expired.
+- **A.checkGrantToken: token: permission** : Check Grant token access for a permission.
 - **A.checkPermission: model='role': idKeyName='roleId': ...permissionKeys** : Check user role in Param.user[idKeyName] with list of permissionKeys.
 - **A.checkRole: model: modelIdName: roleModel: ...keys** : Check user access resource by role base.
 - **A.checkFeature: model: modelIdName: ...keys** : check the feature is enable or not.
