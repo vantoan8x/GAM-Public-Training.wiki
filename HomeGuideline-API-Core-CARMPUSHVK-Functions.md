@@ -245,7 +245,7 @@ Operator should be, + - * / % ^ << >> | max min ceil floor log exp sqrt rt.
 - **A.deleteFile: fromPath: recursive=true** :
 - **A.fileInfor: fromPath: toPath** :
 - **A.checkFileExist: fromPath: isFile** :
-- **A.fileComponent: filepath** : plit filepath to component (ext, name, base, path).
+- **A.fileComponent: filepath** : split filepath to component (ext, name, base, path).
 
 
 #### File Zip
