@@ -238,7 +238,7 @@ Operator should be, + - * / % ^ << >> | max min ceil floor log exp sqrt rt.
 
 ### File API
 #### File Interract
-- **A.writeFile: filePath: fileContent: override=true** :
+- **A.writeFile: filePath: fileContent: mode=override** :
 - **A.readFile: filePath: mode='stream': defValue** : read file in location.
 - **A.pipeFile: filePath: defValue** : pipe file from location ($Res/ : for Resource folder in root src).
 - **A.readFolder: filePath: recursive=false** : : or listFolder are same).
