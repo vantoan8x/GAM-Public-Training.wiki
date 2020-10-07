@@ -102,7 +102,7 @@ _note: when those function failed checked, it return undefined value._
 - **A.unifyObject: obj** : Unified object for remove all duplicated object in array inside input object/pipeData.
 - **A.uniquizedObject: obj** : Uniquized all ObjectId string to ObjectId.
 - **A.deUniquizedObject: obj** : Deuniquized all ObjectId to ObjectId string.
-- **A.transArrayToObject: keyPath: arrs** : transform array to object by keypath.
+- **A.transArrayToObject: arrs: keyPath** : transform array to object by keypath.
 
 
 #### Object Function
