@@ -96,8 +96,8 @@ _note: when those function failed checked, it return undefined value._
 - **A.allValueObject: obj: maxLevel=0** : get all object/subobject (maxLevel <= 0) value into an array.
 
 
-- **A.selectObject: objs: keyPath: value: matchKeyName='match': restKeyName='rest'** : select objs in array/pipeData by keyPath-value, return object.
-- **A.groupObject: objs: keyPath: restKeyName=rest'**: group objs in array/pipeData by keyPath-value, return object.
+- **A.selectObject: arrs: keyPath: value: matchKeyName='match': restKeyName='rest'** : select object in arrs in array/pipeData by keyPath-value, return object.
+- **A.groupObject: arrs: keyPath: restKeyName=rest'**: group obj in array/pipeData arrs by keyPath-value, return object.
 - **A.verifyObject: model: obj** : verify object structure with defined model structure.
 - **A.unifyObject: obj** : Unified object for remove all duplicated object in array inside input object/pipeData.
 - **A.uniquizedObject: obj** : Uniquized all ObjectId string to ObjectId.
