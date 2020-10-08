@@ -312,7 +312,7 @@ udpData = {
 ### Send HTTP request to server
 - **A.setReqTimeout: timeout** : Set request timeout in second to extend duration of current connection.
 - **A.sendData: method: serverUrl: data: header: callback** : send message to server URL, using with sync/await or callback still support both. Remember enable imHTTP config.
-- **A.downloadRange: method: serverUrl: data: header: type='json'** :
+- **A.downloadRange: { method, url, data, header, filePath, typeFile='json', partLength, limitPart}** : dowload part of url data, param is an object.
 - **A.handleBodyData: config** : handle request body (auto parse).
 - **A.parseBodyData: config: header** : parse request body.
 - **A.setCookie: obj: hasEncoded=true** : setcookie value to response to client.
