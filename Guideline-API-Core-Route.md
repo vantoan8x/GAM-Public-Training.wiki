@@ -35,7 +35,6 @@ A Route object file follow the following structure.
             imBroadcast	: true, // Import chat broadcast function, broadcast(eventName, data).
             imUnzipStream	: true, // Unzip input stream or Request.
             imView		: true, // Import View/Template function, getView(viewName, Data).
-            imBase		: true, // Import Base Object, Req.mongo.base, Req.redis.base.
             imMail		: true, // Import Mail Function, sendMail(mailData, sendIntact).
             imUDP		: true, // Import UDP sendUDPMessage, send PubSub or UDP normal message.
             imPush		: true, // Import Push Firebase Function, pushMessage(listUsers, data, sendIntact).
