@@ -229,10 +229,6 @@ Operator should be, + - * / % ^ << >> | max min ceil floor log exp sqrt rt.
 - **A.populate: ... : collectionName: localField: foreignField='_id': '+/-': projectKeys : ...** :
 
 
-#### Mongo Commmon
-- **A.useAdminDB: useAdmin=true** :
-- **A.useDatabase: dbName='commondb'** :
-
 
 ***
 
