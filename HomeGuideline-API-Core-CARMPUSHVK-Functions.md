@@ -294,7 +294,8 @@ udpData = {
 ***
 
 ### Password function, let enable (route/controller).config.imCodec to use those below function.
-- **A.createPassword: password** : create encoded password used to save to DB, return encoded string password.
+- **A.createPassword: password** : create standard password.
+- **A.hashPassword: password** : hash a password into encode string password.
 - **A.checkPassword: password: encodedPassword** : check password matched with encoded password.
 
 ***
