@@ -170,8 +170,8 @@ Operator should be, + - * / % ^ << >> | max min ceil floor log exp sqrt rt.
 
 #### Cache Object
 - **A.getDBCachedObject: modelName: id: unCached=false: exFilter** : get cached object of from db object.
-- **A.setCacheObject: model: key: obj: expired** :
-- **A.getCacheObject: model: key** :
+- **A.setCachedObject: model: key: obj: expired** :
+- **A.getCachedObject: model: key** :
 - **A.setKValue: key: val: expired** :
 - **A.getKValue: key** :
 
