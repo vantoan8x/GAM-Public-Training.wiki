@@ -104,13 +104,14 @@ A Route object file follow the following structure.
 
 #### checkMIFs, checkCMIFs:
         checkMIFs		: ["project", "wiki", "project:projectId->wiki,budget,MIF"],
+        checkCMIFs		: ["project", "wiki"],
 
 - This config will get project(:projectId) from request, then assign the object -> Req/Param, then check, all done automatically.
 - will check,
-    - Param 1 in array : "project".
+    - Param 1, 2 in array : "project", "wiki":
         - 1.1. Req.company.feature.project.
         - 1.2. Req.company.feature.wiki, and also will check:
-    - Param 2 in array : "project:projectId->wiki,budget,MIF".
-        - 2.1. Req.project(:projectId).feature.wiki,
-        - 2.2. Req.project(:projectId).feature.budget,
-        - 2.3. Check MIF of current request userId in Req.project(:projectId).memberIds.
+    - Param 3 in array : "project:projectId->wiki,budget,MIF":
+        - 3.1. Req.project(:projectId).feature.wiki,
+        - 3.2. Req.project(:projectId).feature.budget,
+        - 3.3. Check MIF of current request userId in Req.project(:projectId).memberIds.
