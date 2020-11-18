@@ -64,7 +64,7 @@
 - **A.isRegex(regex)**: check if val matched regex expression, return String value.
 - **A.isAlpha(min = -1, max = -1)**: check if alpha string.
 - **A.isAlphaNumeric(min = -1, max = -1)**: check if alpha string or numeric.
-- **A.isHexa()**: check if it is hexadecimal number.
+- **A.isHexa(length)**: check if it is hexadecimal number, and limit length if specific.
 - **A.isUserName()**: check if it is username.
 - **A.isCommitMessage()**: check if it is git commit message.
 - **A.isGitBranch()**: check if it is git name.
@@ -74,7 +74,10 @@
 - **A.isDomain()**: check if is domain.
 - **A.isHost()**: check if is Host(domain/ip:port).
 - **A.isPort()**: check if is port.
+- **A.isColor()**: check if is rgb color.
+- **A.isAlphaColor()**: check if is rgba color.
 - **A.isRandom(min, max, floor = false)**: Randomize a number from min to max, floor is flag to cut to interger.
+- **A.isAny()**: don't/ignore check, any type of data.
 - **A.noneCheck()**: don't/ignore check.
 
 _note: when those function failed checked, it return undefined value._
