@@ -100,7 +100,8 @@ _note: when those function failed checked, it return undefined value._
 
 
 - **A.selectObject: arrs: keyPath: value: matchKeyName='match': restKeyName='rest'** : select object in arrs in array/pipeData by keyPath-value, return object.
-- **A.groupObject: arrs: keyPath: restKeyName=rest'**: group obj in array/pipeData arrs by keyPath-value, return object.
+- **A.groupObject: arrs: keyPath: restKeyName='rest'**: group obj in array/pipeData arrs by keyPath-value, return object.
+- **A.limitObject: arrs: keyPath, limitSize, skipFrom**: Limit the size of the object of key-path defined.
 - **A.verifyObject: model: obj** : verify object structure with defined model structure.
 - **A.unifyObject: obj** : Unified object for remove all duplicated object in array inside input object/pipeData.
 - **A.uniquizedObject: obj** : Uniquized all ObjectId string to ObjectId.
