@@ -38,7 +38,7 @@
 
 ### Some Common function A (usually used to verify model field).
 - **A.autoId()**: auto create new Mongo Id obejct.
-- **A.autoIncrease: model)**: auto increase this key value.
+- **A.autoIncrease(model, fromValue, step)**: auto increase this key value.
 - **A.autoHash(length = 8)**: auto generat hash string with length.
 - **A.isIdString()**: check if a Mongo ID String, return string Id.
 - **A.isString(min = -1, max = -1)**: check if val is String, max: maximum length, min: minimum length.
