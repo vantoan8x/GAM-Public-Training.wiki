@@ -241,12 +241,13 @@ Operator should be, + - * / % ^ << >> | max min ceil floor log exp sqrt rt.
 - **A.writeFile: filePath: fileContent: mode=override** :
 - **A.readFile: filePath: mode='stream': defValue** : read file in location.
 - **A.pipeFile: filePath: defValue** : pipe file from location ($Res/ : for Resource folder in root src).
-- **A.readFolder: filePath: recursive=false** : : or listFolder are same).
-- **A.copyFile: fromPath: toPath: recursive=true: removeSource=false** :
-- **A.moveFile: fromPath: toPath: recursive=true** :
-- **A.deleteFile: fromPath: recursive=true** :
-- **A.fileInfor: fromPath: toPath** :
-- **A.checkFileExist: fromPath: isFile** :
+- **A.readFolder: filePath: recursive=false** : : or listFolder are same): read  folder content.
+- **A.copyFile: fromPath: toPath: recursive=true: removeSource=false** : Copy file/folder to another location, do it wit subfolder of not.
+- **A.moveFile: fromPath: toPath: recursive=true** : Move a file/folder to another place, do it with subfolder item or not.
+- **A.deleteFile: fromPath: recursive=true** : Delete file from a path
+- **A.fileInfor: fromPath: toPath** : Get file information.
+- **A.checkFileExist: fromPath: isFile** : Check filr existed ir not.
+- **A.checkPathSecure: ...filepaths** : Check file path has secure or not, example as .. or root splash /.
 - **A.fileComponent: filepath** : split filepath to component (ext, name, base, path).
 
 
