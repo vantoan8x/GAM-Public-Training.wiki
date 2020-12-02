@@ -66,7 +66,7 @@
 - **A.isAlphaNumeric(min = -1, max = -1)**: check if alpha string or numeric.
 - **A.isHexa(length)**: check if it is hexadecimal number, and limit length if specific.
 - **A.isUserName()**: check if it is username.
-- **A.isShortName(models)**: check if it is shortName and uniquized.
+- **A.isShortName(length=1024, model1:keyPath1, model2, model3:keypath3, ...(modelN:keyPathN))**: check if it is shortName and uniquized, all model->keyPath could not contain same value.
 - **A.isCommitMessage()**: check if it is git commit message.
 - **A.isGitBranch()**: check if it is git name.
 - **A.isIP()**: check if ip address.
