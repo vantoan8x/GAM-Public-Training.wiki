@@ -66,6 +66,7 @@
 - **A.isAlphaNumeric(min = -1, max = -1)**: check if alpha string or numeric.
 - **A.isHexa(length)**: check if it is hexadecimal number, and limit length if specific.
 - **A.isUserName()**: check if it is username.
+- **A.isShortName(models)**: check if it is shortName and uniquized.
 - **A.isCommitMessage()**: check if it is git commit message.
 - **A.isGitBranch()**: check if it is git name.
 - **A.isIP()**: check if ip address.
@@ -99,7 +100,6 @@ _note: when those function failed checked, it return undefined value._
 - **A.allValueObject: obj: maxLevel=0** : get all object/subobject (maxLevel <= 0) value into an array.
 
 
-- **A.withObject: obj: keyPath: func** : loop deeply all object by the path and cal the func(Req, pipeData, ctx, parent, pkey) to process the found object.
 - **A.selectObject: arrs: keyPath: value: matchKeyName='match': restKeyName='rest'** : select object in arrs in array/pipeData by keyPath-value, return object.
 - **A.groupObject: arrs: keyPath: restKeyName='rest'**: group obj in array/pipeData arrs by keyPath-value, return object.
 - **A.limitObject: arrs: keyPath, limitSize, skipFrom**: Limit the size of the object of key-path defined.
@@ -108,6 +108,9 @@ _note: when those function failed checked, it return undefined value._
 - **A.uniquizedObject: obj** : Uniquized all ObjectId string to ObjectId.
 - **A.deUniquizedObject: obj** : Deuniquized all ObjectId to ObjectId string.
 - **A.transArrayToObject: arrs: keyPath** : transform array to object by keypath.
+- **A.withObject: obj: keyPath: func** : loop deeply all object by the path and cal the func(Req, pipeData, ctx, parent, pkey) to process the found object.
+- **A.deleteObject: obj: keyPath: checkKey, checkValue** : loop deeply all object by the path checkKey and delete this object as it was  same checkValue.
+- **A.listObject: obj: keyPath: checkKey, checkValue** : loop deeply all object by the path checkKey and collect this object as it was same checkValue.
 
 
 #### Object Function
