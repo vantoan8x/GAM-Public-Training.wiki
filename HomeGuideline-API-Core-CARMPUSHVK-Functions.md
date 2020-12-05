@@ -254,7 +254,8 @@ Operator should be, + - * / % ^ << >> | max min ceil floor log exp sqrt rt.
 - **A.checkFileExist: fromPath: isFile** : Check filr existed ir not.
 - **A.checkPathSecure: ...filepaths** : Check file path has secure or not, example as .. or root splash /.
 - **A.fileComponent: filepath** : split filepath to component (ext, name, base, path).
-
+- **A.pathJoin: ...paths** : Join all paths and return joined path.
+- **A.pathSplit: path** : Split path into component of folders.
 
 #### File Zip
 - **A.zipFile: fromPath: toPath: password=''** :
