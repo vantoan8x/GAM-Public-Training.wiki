@@ -42,6 +42,7 @@ A Route object file follow the following structure.
             checkMIFs	: [], // Check MIF, Member In Feature.
             checkCMIFs	: [], // Check Company MIF, Member In Company Feature.
             uploadToFile	: true, // Config save request Body to file name headers["file-name"] or query["file-name"].
+            formToFile	: true, // Parse and save request form body to file.
             BasicAuth	: true, // Use Basic Authentication.
             BasicExcepts	: ["/icheck/", "/basic/ignore"], // Basic Excepts Route List to be ignore checked.
             BasicExtURL	: "https://gam.com/bscheck/companyId", // Basic External URL, if not set use internal basic authentication.
