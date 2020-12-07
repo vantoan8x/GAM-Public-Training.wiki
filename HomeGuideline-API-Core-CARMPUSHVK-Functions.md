@@ -43,6 +43,7 @@
 - **A.isIdString()**: check if a Mongo ID String, return string Id.
 - **A.isString(min = -1, max = -1)**: check if val is String, max: maximum length, min: minimum length.
 - **A.isPath(val)**: check if val is File/Folder path.
+- **A.isFile(val)**: check if val is File Name only.
 - **A.isDate()**: check if val is Date, return Date type.
 - **A.isNow()**: get current Date Time.
 - **A.isTime()**: check if val is Time hh:mm:ss or number, 01h01m01s = (01 * 3600) + (01 * 60) + 01 = 3661, return Number, mili-second is point decimal.
