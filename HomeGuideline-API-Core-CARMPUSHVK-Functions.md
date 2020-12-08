@@ -53,7 +53,7 @@
 - **A.isNumber(min, max)**: check if val is Decimal number, in range of (min, max) if any side defined, return Number value.
 - **A.isInteger(min, max)**: check if val is Integer number, in range of (min, max) if any side defined, return Integer value.
 - **A.isBoolean()**: check if val is Boolean format, true or false, return Boolean value.
-- **A.isArrayIds()**: check if val is Array contain all Id string, return Array if Id String value.
+- **A.isIdArray()**: check if val is Array contain all Id string, return Array if Id String value.
 - **A.isArray()**: check if val is Array format, return Array value.
 - **A.isObject()**: check if val is Object format, return Object value.
 - **A.isNumberEnum(...arrs)**: check if val is Number Enumeration, list on the rest parameters, return Number value.
@@ -61,6 +61,9 @@
 - **A.isEnumArray(vals, ...arrs)**: check if vals contains Number/String Enumeration, list on the rest parameters, return vals value.
 - **A.isNumberEnumArray(vals, ...arrs)**: check if vals contains Number Enumeration, list on the rest parameters, return vals value.
 - **A.isStringEnumArray(vals, ...arrs)**: check if vals contains String Enumeration, list on the rest parameters, return vals value.
+- **A.isStringArray(vals, min, max)**: check if this is array of string, every string item limited at min-length, max-length.
+- **A.isNumberArray(vals, min, max)**: check if this is array of Number, every number item limited at min-value, max-value if specificed.
+- **A.isIntegerArray(vals, min, max)**: check if this is array of Integer, every integer item limited at min-value, max-value if specificed.
 - **A.isEnum(...arrs)**: check if val is Number/String Enumeration, list on the rest parameters, return val value.
 - **A.isRegex(regex)**: check if val matched regex expression, return String value.
 - **A.isAlpha(min = -1, max = -1)**: check if alpha string.
