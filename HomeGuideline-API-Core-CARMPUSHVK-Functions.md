@@ -262,12 +262,13 @@ Operator should be, + - * / % ^ << >> | max min ceil floor log exp sqrt rt.
 - **A.pathSplit: path** : Split path into component of folders.
 
 #### File Zip
-- **A.zipFile: fromPath: toPath: password=''** :
-- **A.unZipFile: fromPath: toPath: password=''** :
+- **A.zipFile: fromPath: toPath: password=''** : Zip a file or folder to toPath.
+- **A.unZipFile: fromPath: toPath: password=''** : Unzip file to toPath.
+- **A.zipMultipleFile: parentPath: listFiles: toPath: password=''** : Zip list of file from parentFolder.
 
 #### File System
-- **A.chmodFile: fromPath: mode: recursive=false** :
-- **A.chownFile: fromPath: user: group: recursive=false** :
+- **A.chmodFile: fromPath: mode: recursive=false** : Change file/folder access permission for user, group or this own user or other.
+- **A.chownFile: fromPath: user: group: recursive=false** : Change file/folder owner.
 
 
 ***
