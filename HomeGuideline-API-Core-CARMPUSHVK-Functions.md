@@ -208,7 +208,6 @@ Operator should be, + - * / % ^ << >> | max min ceil floor log exp sqrt rt.
 - **A.updateSubItem: colName: keyPath: filter: subKey: subValue** : Update found object in array of document.
 - **A.insertSubItem: colName: keyPath: filter: subKey: subValue** : Insert found object into array of document.
 - **A.removeSubItem: colName: keyPath: filter: subKey: subValue** : Remove found object from array of document.
-- **A.removeAllSubItem: colName: keyPath: filter: subKey: subValue** : Remove all found object from array of document.
 
  
 #### Insert One
