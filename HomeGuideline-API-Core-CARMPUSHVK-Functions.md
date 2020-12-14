@@ -199,8 +199,18 @@ Operator should be, + - * / % ^ << >> | max min ceil floor log exp sqrt rt.
 - **A.getDBObject: colName: filter** : get database object with filter.
 - **A.setDBObject: colName: object** : set new object into database.
 - **A.updateDBObject: colName: object: keyName: mustCreate=false** : update (or create new) object into database.
+- **A.dbRaw: funcName, colName, ...params** : Call db collection function and return raw object.
+- **A.dbCall: funcName, colName, ...params** : Call db collection function and return data object.
 
 
+#### Database Sub Object
+- **A.findSubItem: colName: keyPath: filter: subKey** : Find object in an array in document.
+- **A.updateSubItem: colName: keyPath: filter: subKey: subValue** : Update found object in array of document.
+- **A.insertSubItem: colName: keyPath: filter: subKey: subValue** : Insert found object into array of document.
+- **A.removeSubItem: colName: keyPath: filter: subKey: subValue** : Remove found object from array of document.
+- **A.removeAllSubItem: colName: keyPath: filter: subKey: subValue** : Remove all found object from array of document.
+
+ 
 #### Insert One
 - **A.insertOne: collectionName: obj: hasReturn=true** : insert item (obj or pipeData) into Database, hasReturn to return the created item from database.
 - **A.insertOneWIndex: srcCollection: localField: foreignField: targetCollection: groupField: obj** :
