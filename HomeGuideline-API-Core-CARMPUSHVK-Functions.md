@@ -205,9 +205,9 @@ Operator should be, + - * / % ^ << >> | max min ceil floor log exp sqrt rt.
 
 #### Database Sub Object
 - **A.findSubItem: colName: keyPath: filter: subKey** : Find object in an array in document.
-- **A.updateSubItem: colName: keyPath: filter: subKey: subValue** : Update found object in array of document.
-- **A.insertSubItem: colName: keyPath: filter: subKey: subValue** : Insert found object into array of document.
-- **A.removeSubItem: colName: keyPath: filter: subKey: subValue** : Remove found object from array of document.
+- **A.updateSubItem: colName: idKey: keyPath: subValue: subKey: shouldReplace=false** : Update sub object itemValue in array of found document.
+- **A.insertSubItem: colName: idKey: keyPath: itemValue** : Insert sub object itemValue into array of found document.
+- **A.removeSubItem: colName: idKey: keyPath: itemValue** : Remove sub object itemValue from array of found document.
 
  
 #### Insert One
