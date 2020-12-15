@@ -138,7 +138,7 @@ _note: when those function failed checked, it return undefined value._
 - **A.checkObject: obj: typeAndOr: condictions: successObject: failedObject** : check the condictions with typeAndOr, then return successObject or failedObject matching with the result of checking.
 - **A.caseObject: obj: ...optObjs** : check the condiction matching with optObjs, optObj defined as pair of (value: object).
 - **A.typeObject: obj: mustBeType** : check object must be type such as: string, array, object, empty, emptyString, emptyArray, emptyObject, null, undefined, boolean, number, int/integer, float/double, date, exist.
-- **A.indexObject: obj: arrs: foundValue** : get index of object obj inside array arrs, return foundValue or index of object.
+- **A.indexObject: obj: arrs: foundValue: unfoundValue** : get index of object obj inside array arrs, return foundValue/unfoundValue or index of object.
 
 
 #### Calculate
