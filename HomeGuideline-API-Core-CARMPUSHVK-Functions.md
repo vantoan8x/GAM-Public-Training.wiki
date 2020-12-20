@@ -114,8 +114,8 @@ _note: when those function failed checked, it return undefined value._
 - **A.deUniquizedObject: obj** : Deuniquized all ObjectId to ObjectId string.
 - **A.transArrayToObject: arrs: keyPath** : transform array to object by keypath.
 - **A.withObject: obj: keyPath: func** : loop deeply all object by the path and cal the func(Req, pipeData, ctx, parent, pkey) to process the found object.
-- **A.deleteObject: obj: keyPath: checkKey, checkValue** : loop deeply all object by the path checkKey and delete this object as it was  same checkValue.
-- **A.listObject: obj: keyPath: checkKey, checkValue** : loop deeply all object by the path checkKey and collect this object as it was same checkValue.
+- **A.deleteObject: obj: keyPath: checkKey: checkValue** : loop deeply all object by the path checkKey and delete this object as it was  same checkValue.
+- **A.listObject: obj: keyPath: checkKey: checkValue** : loop deeply all object by the path checkKey and collect this object as it was same checkValue.
 - **A.checkUniquized: val: model,key: model->key: ...**: Check if val is not exist in any document of any collection model.
 
 
