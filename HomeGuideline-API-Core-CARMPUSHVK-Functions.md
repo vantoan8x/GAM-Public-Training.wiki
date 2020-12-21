@@ -200,8 +200,8 @@ Operator should be, + - * / % ^ << >> | max min ceil floor log exp sqrt rt.
 - **A.getDBObject: colName: filter** : get database object with filter.
 - **A.setDBObject: colName: object** : set new object into database.
 - **A.updateDBObject: colName: object: keyName: mustCreate=false** : update (or create new) object into database.
-- **A.dbRaw: funcName: colName: ...params** : Call db collection function and return raw object.
-- **A.dbCall: funcName: colName: ...params** : Call db collection function and return data object.
+- **A.dbRaw: colName: funcName: ...params** : Call db collection function and return raw object.
+- **A.dbCall: colName: funcName: ...params** : Call db collection function and return data object.
 
 
 #### Database Sub Object
