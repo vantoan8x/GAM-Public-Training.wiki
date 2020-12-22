@@ -181,6 +181,9 @@ Operator should be, + - * / % ^ << >> | max min ceil floor log exp sqrt rt.
 - **A.getView: viewName: extras** : get html view of a defination view.
 
 
+- **A.checkPathPermission: rolePathModel: listPaths: listKeys: allDocument=false** : Check if those paths on listPaths break the list key in model rolePathModel;
+- **A.getUserTeam: projectId: userId** : Get list Teams of this userId/or current logged in user in projectId or current project.
+
 #### Tree Cache
 - **A.setTreeCacheValue: group: keyPath: value: expired** : set cached object in tree save-model.
 - **A.getTreeCacheValue: group: keyPath: cached=true** : get cached object in tree save-model.
