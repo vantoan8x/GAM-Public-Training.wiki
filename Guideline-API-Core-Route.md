@@ -27,6 +27,7 @@ A Route object file follow the following structure.
             imCSRF		: true, // Use CSRF for this route, (incase of App Config don't use CSRF).
             imCookie	: true, // Parse cookie sent from request, function setCookie(obj).
             imCompany	: false, // Use company/group user.
+            imProject	: false, // Use project/group user.
             imChat		: true, // Import Chat Function, sendMessage.
             imCodec		: true, // Import Codec function, createPassword, comparePassword.
             imCache		: true, // Import Cache function, getKValue, setKValue, uniqueString, getRedisDB, mergeToken, notifyClearCache, refreshDB.
