@@ -168,6 +168,9 @@ Operator should be, + - * / % ^ << >> | max min ceil floor log exp sqrt rt.
 - **A.formatString: formatString: ...params** : return format/replace string '{{index|name}}', return new string.
 
 
+#### Inline Function
+- **A.checkMention: newString: oldString: userModel="user": teamModel="team"** : check and return object list for team, user and shortName.
+
 #### Role, Feature Checking
 - **A.grantToken: token: permission: expired** : Grant token access for a permission string key, in expired.
 - **A.checkGrantToken: token: permission** : Check Grant token access for a permission.
