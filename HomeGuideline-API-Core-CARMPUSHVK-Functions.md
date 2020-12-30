@@ -226,7 +226,7 @@ Operator should be, + - * / % ^ << >> | max min ceil floor log exp sqrt rt.
 - **A.insertManyWIndex: srcCollection: localField: foreignField: targetCollection: groupField: objs** :
 
 #### Find One
-- **A.findById: collectionName: idKey='_id'** : find item in database, idKey is key or object of object '$match' filter.
+- **A.findById: collectionName: idKey='_id': newData** : find item in database, idKey is key or object of object '$match' filter, specific newData to writeNew Data when not found.
 - **A.findByIdWIndex: routeSrcField: foreignField: targetCollection: groupField: routeTargetField** :
 
 #### Find many
@@ -234,11 +234,11 @@ Operator should be, + - * / % ^ << >> | max min ceil floor log exp sqrt rt.
 - **A.findManyWIndex: routeSrcField: foreignField: targetCollection: groupField** :
 
 #### Update One
-- **A.updateById: collectionName: idKey='_id': updateData={}: mergeOpt=false** : update item in database, idKey is key of object '$match' filter.
+- **A.updateById: collectionName: idKey='_id': updateData={}: shouldCreated=false** : update item in database, idKey is key of object '$match' filter, it insert updateData when not found and shouldCreated=true.
 - **A.updateByIdWIndex: routeSrcField: foreignField: targetCollection: groupField: routeTargetField: filterKey="_id", updatedData={}** :
 
 #### Update Many
-- **A.updateMany: collectionName: key='_id': updateData={}: mergeOpt=false** : update many items in database, key is key of object '$match' filter
+- **A.updateMany: collectionName: key='_id': updateData={}** : update many items in database, key is key of object '$match' filter
 - **A.updateManyWIndex: routeSrcField: foreignField: targetCollection: groupField: routeTargetField: filterKey='_id': updateData={}** :
 
 #### Delete One
