@@ -121,8 +121,8 @@ _note: when those function failed checked, it return undefined value._
 
 
 #### Object Function
-- **A.getKObject: keyPath: obj** : get/gather object by keypath.
-- **A.setKObject: keyPath: obj** : get/gather object by keypath.
+- **A.getKObject: obj: keyPath** : get/gather object by keypath.
+- **A.setKObject: obj: keyPath** : get/gather object by keypath.
 - **A.copyKObject: ... : fromkey, toKey : ...** : copy key in object, unreturned result.
 - **A.moveKObject: ... : fromkey, toKey : ...** : move key in object, unreturned result.
 - **A.deleteKObject: ...keyPaths** : delete key in object, no result.
