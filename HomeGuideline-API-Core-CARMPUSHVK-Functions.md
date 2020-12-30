@@ -108,6 +108,7 @@ _note: when those function failed checked, it return undefined value._
 - **A.lookupObject: objs: ...[localKey, lookupModel, lookupKey, saveAsKey, limitSize, ...projectKeys]** : Lookup value by lookupModel and lookupKey, then filling back tho object in objs named by saveAsKey, if limitSize is "object" or -1 it tell lookup function just file first found object as object.
 - **A.selectObject: arrs: keyPath: value: matchKeyName='match': restKeyName='rest'** : select object in arrs in array/pipeData by keyPath-value, return object.
 - **A.matchObject: arr1: arr2: matchKey="_id": saveAsKey: ...projectKeys** : search all item in arr2 match with item in arr2 by matchKey, then project item2 by projestKeys, and finally assign item2 into item1, or merge (saveAsKey null or empty).
+- **A.recursiveObject: arrs: childKeyPath** : List all object and object in children array into an array.
 - **A.groupObject: arrs: keyPath: restKeyName='rest'**: group obj in array/pipeData arrs by keyPath-value, return object.
 - **A.limitObject: arrs: keyPath, limitSize, skipFrom**: Limit the size of the object of key-path defined.
 - **A.verifyObject: model: obj:  ...keys** : verify object structure with defined model structure, and same as verifyInput function, (using 'key-' to remove this key, 'key' or 'key+' to keep this result key, 'key!' to require user must sent to server. Used with model record-type verify)
