@@ -272,6 +272,7 @@ Operator should be, + - * / % ^ << >> | max min ceil floor log exp sqrt rt.
 - **A.writeFile: filePath: fileContent: mode=override** :
 - **A.readFile: filePath: mode='stream': defValue** : read file in location.
 - **A.pipeFile: filePath: defValue** : pipe file from location ($Res/ : for Resource folder in root src).
+- **A.createFolder: paths: recursive=false** : create folder by given path, created parent folder if not existed (recursive=true).
 - **A.readFolder: filePath: mode: recursive=false** : : or listFolder are same): read  folder content, mode is file, folder or any(default).
 - **A.copyFile: fromPath: toPath: recursive=true: removeSource=false** : Copy file/folder to another location, do it wit subfolder of not.
 - **A.moveFile: fromPath: toPath: recursive=true** : Move a file/folder to another place, do it with subfolder item or not.
