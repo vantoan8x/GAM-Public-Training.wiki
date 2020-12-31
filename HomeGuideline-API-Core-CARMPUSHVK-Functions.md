@@ -287,6 +287,7 @@ Operator should be, + - * / % ^ << >> | max min ceil floor log exp sqrt rt.
 
 #### File Zip
 - **A.zipFile: fromPath: toPath: password=''** : Zip a file or folder to toPath.
+- **A.viewZip: fromPath: password=''** : View zip file fromPath content.
 - **A.unZipFile: fromPath: toPath: password=''** : Unzip file to toPath.
 - **A.zipMultipleFile: parentPath: listFiles: toPath: password=''** : Zip list of file from parentFolder.
 
