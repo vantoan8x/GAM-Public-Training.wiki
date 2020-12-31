@@ -107,9 +107,10 @@ _note: when those function failed checked, it return undefined value._
 
 - **A.lookupObject: objs: ...[localKey, lookupModel, lookupKey, saveAsKey, limitSize, ...projectKeys]** : Lookup value by lookupModel and lookupKey, then filling back tho object in objs named by saveAsKey, if limitSize is "object" or -1 it tell lookup function just file first found object as object.
 - **A.selectObject: arrs: keyPath: value: matchKeyName='match': restKeyName='rest'** : select object in arrs in array/pipeData by keyPath-value, return object.
-- **A.matchObject: arr1: arr2: matchKey="_id": saveAsKey: ...projectKeys** : search all item in arr2 match with item in arr2 by matchKey, then project item2 by projestKeys, and finally assign item2 into item1, or merge (saveAsKey null or empty).
+- **A.matchObject: arr1: arr2: matchKey1="_id": matchKey2="_id": saveAsKey: ...projectKeys** : search all item in arr2 match with item in arr2 by matchKey1, matchKey2, then project item2 by projestKeys, and finally assign item2 into item1, or merge (saveAsKey null or empty).
 - **A.recursiveObject: arrs: childKeyPath** : List all object and object in children array into an array.
 - **A.mergeReduceObject: arrs: childKey: keepParent=false** : merge Reduce child item into its parent object, then delete child object.
+- **A.purgeReduceObject: arr1: arr2: matchKey1: matchKey2** : purge Reduce child item int arr2, by compare with arr2 by matchKey1, matchKey2.
 - **A.groupObject: arrs: keyPath: restKeyName='rest'**: group obj in array/pipeData arrs by keyPath-value, return object.
 - **A.limitObject: arrs: keyPath, limitSize, skipFrom**: Limit the size of the object of key-path defined.
 - **A.listObject: obj: keyPath: checkKey: checkValue** : loop deeply all object by the path checkKey and collect this object as it was same checkValue.
