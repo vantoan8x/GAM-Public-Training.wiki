@@ -109,8 +109,11 @@ _note: when those function failed checked, it return undefined value._
 - **A.selectObject: arrs: keyPath: value: matchKeyName='match': restKeyName='rest'** : select object in arrs in array/pipeData by keyPath-value, return object.
 - **A.matchObject: arr1: arr2: matchKey="_id": saveAsKey: ...projectKeys** : search all item in arr2 match with item in arr2 by matchKey, then project item2 by projestKeys, and finally assign item2 into item1, or merge (saveAsKey null or empty).
 - **A.recursiveObject: arrs: childKeyPath** : List all object and object in children array into an array.
+- **A.mergeReduceObject: arrs: childKey: keepParent=false** : merge Reduce child item into its parent object, then delete child object.
 - **A.groupObject: arrs: keyPath: restKeyName='rest'**: group obj in array/pipeData arrs by keyPath-value, return object.
 - **A.limitObject: arrs: keyPath, limitSize, skipFrom**: Limit the size of the object of key-path defined.
+- **A.listObject: obj: keyPath: checkKey: checkValue** : loop deeply all object by the path checkKey and collect this object as it was same checkValue.
+
 - **A.verifyObject: model: obj:  ...keys** : verify object structure with defined model structure, and same as verifyInput function, (using 'key-' to remove this key, 'key' or 'key+' to keep this result key, 'key!' to require user must sent to server. Used with model record-type verify)
 - **A.unifyObject: obj** : Unified object for remove all duplicated object in array inside input object/pipeData.
 - **A.uniquizedObject: obj** : Uniquized all ObjectId string to ObjectId.
@@ -118,7 +121,6 @@ _note: when those function failed checked, it return undefined value._
 - **A.transArrayToObject: arrs: keyPath** : transform array to object by keypath.
 - **A.withObject: obj: keyPath: func** : loop deeply all object by the path and cal the func(Req, pipeData, ctx, parent, pkey) to process the found object.
 - **A.deleteObject: obj: keyPath: checkKey: checkValue** : loop deeply all object by the path checkKey and delete this object as it was  same checkValue.
-- **A.listObject: obj: keyPath: checkKey: checkValue** : loop deeply all object by the path checkKey and collect this object as it was same checkValue.
 - **A.checkUniquized: val: model,key: model->key: ...**: Check if val is not exist in any document of any collection model.
 
 
