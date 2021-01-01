@@ -286,8 +286,8 @@ Operator should be, + - * / % ^ << >> | max min ceil floor log exp sqrt rt.
 - **A.pathSplit: path** : Split path into component of folders.
 
 #### File Zip
-- **A.zipFile: fromPath: toPath: password=''** : Zip a file or folder to toPath.
-- **A.viewZip: fromPath: password=''** : View zip file fromPath content.
+- **A.zipFile: fromPath: toPath: password='': excepts** : Zip a file or folder to toPath.
+- **A.viewZip: fromPath: password='': excepts** : View zip file fromPath content.
 - **A.unZipFile: fromPath: toPath: password=''** : Unzip file to toPath.
 - **A.zipMultipleFile: parentPath: listFiles: toPath: password=''** : Zip list of file from parentFolder.
 
