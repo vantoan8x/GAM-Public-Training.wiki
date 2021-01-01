@@ -288,8 +288,8 @@ Operator should be, + - * / % ^ << >> | max min ceil floor log exp sqrt rt.
 #### File Zip
 - **A.zipFile: fromPath: toPath: password='': excepts** : Zip a file or folder to toPath.
 - **A.viewZip: fromPath: password='': excepts** : View zip file fromPath content.
-- **A.unZipFile: fromPath: toPath: password=''** : Unzip file to toPath.
-- **A.zipMultipleFile: parentPath: listFiles: toPath: password=''** : Zip list of file from parentFolder.
+- **A.unZipFile: fromPath: toPath: password='': excepts** : Unzip file to toPath.
+- **A.zipMultipleFile: parentPath: listFiles: toPath: password='': excepts** : Zip list of file from parentFolder.
 
 #### File System
 - **A.chmodFile: fromPath: mode: recursive=false** : Change file/folder access permission for user, group or this own user or other.
