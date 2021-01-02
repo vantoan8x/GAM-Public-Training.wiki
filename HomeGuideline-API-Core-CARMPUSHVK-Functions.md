@@ -172,6 +172,7 @@ Operator should be, + - * / % ^ << >> | max min ceil floor log exp sqrt rt.
 - **A.splitString: splitLetter: ...strings** :
 - **A.replaceString: stringParam: searchString: replaceString** :
 - **A.formatString: formatString: ...params** : return format/replace string '{{index|name}}', return new string.
+- **A.appendString: strs: append** : add append string at the end of strs, and return strs.
 
 
 #### Inline Function
@@ -284,6 +285,7 @@ Operator should be, + - * / % ^ << >> | max min ceil floor log exp sqrt rt.
 - **A.fileComponent: filepath** : split filepath to component (ext, name, base, path).
 - **A.pathJoin: ...paths** : Join all paths and return joined path.
 - **A.pathSplit: path** : Split path into component of folders.
+- **A.getDocumentFolder: colName: fromPath: recursive=1: value=false: ...permitKeys** : get list Document from database by fromPath, deeply level with recursive, by value from all key permitKeys.
 
 #### File Zip
 - **A.zipFile: fromPath: toPath: password='': excepts** : Zip a file or folder to toPath.
