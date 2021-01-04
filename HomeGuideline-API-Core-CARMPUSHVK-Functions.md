@@ -154,6 +154,9 @@ _note: when those function failed checked, it return undefined value._
 Operator should be, + - * / % ^ << >> | max min ceil floor log exp sqrt rt.
 
 
+#### Compress Data
+- **A.compressData: data: zipType="gzip": keepRaw** : Compress data with zipType, and keepRaw if not match any compression methodology.
+- **A.decompressData: data: zipType="gzip": keepRaw** : Decompress data with zipType, and keepRaw if not match any compression methodology.
 
 #### Utilites
 - **A.generateUniqueID: randLength=48: embededString** :
