@@ -240,9 +240,14 @@ Operator should be, + - * / % ^ << >> | max min ceil floor log exp sqrt rt.
 - **A.findById: collectionName: idKey='_id': newData** : find item in database, idKey is key or object of object '$match' filter, specific newData to writeNew Data when not found.
 - **A.findByIdWIndex: routeSrcField: foreignField: targetCollection: groupField: routeTargetField** :
 
-#### Find many
+#### Find Many
 - **A.findMany: collectionName: key: groupByKey: groupSaveKey** : find many items in database, key is key or object of object '$match' filter.
 - **A.findManyWIndex: routeSrcField: foreignField: targetCollection: groupField** :
+
+#### Find From Multiple Collection
+- **A.findByIdFrom: idValue: shouldUnion=true: model1,key1: model2,key2: model3,key3, ...** : Gather data (one/zero object per collection) from many collection.key, return array (union = true) or object (union = false).
+- **A.findManyFrom: idValue: shouldUnion=true: model1,key1: model2,key2: model3,key3, ...** : Gather data (many/zero objects per collection) from many collection.key, return array (union = true) or object (union = false).
+
 
 #### Update One
 - **A.updateById: collectionName: idKey='_id': updateData={}: shouldCreated=false** : update item in database, idKey is key of object '$match' filter, it insert updateData when not found and shouldCreated=true.
