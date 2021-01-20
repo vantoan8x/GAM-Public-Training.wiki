@@ -142,6 +142,7 @@ _note: when those function failed checked, it return undefined value._
 
 #### Object Condition
 - **A.assertObject: obj: typeAndOr: condictions: failedObject** : assert value by condiction, type is only or/and operand, if the result is failed, flow will be stoped and return failedObject.
+- **A.existedObject: obj: keyPath: value: returnFoundObj: returnFalseObj** : check if value existed in obj, then return returnFoundObj, otherwise return returnFoundObj.
 - **A.checkObject: obj: typeAndOr: condictions: successObject: failedObject** : check the condictions with typeAndOr, then return successObject or failedObject matching with the result of checking.
 - **A.caseObject: obj: ...optObjs** : check the condiction matching with optObjs, optObj defined as pair of (value: object).
 - **A.typeObject: obj: mustBeType** : check object must be type such as: string, array, object, empty, emptyString, emptyArray, emptyObject, null, undefined, boolean, number, int/integer, float/double, date, exist.
