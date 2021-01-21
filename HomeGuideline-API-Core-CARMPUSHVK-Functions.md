@@ -124,7 +124,7 @@ _note: when those function failed checked, it return undefined value._
 - **A.withObject: obj: keyPath: func** : loop deeply all object by the path and cal the func(Req, pipeData, ctx, parent, pkey) to process the found object.
 - **A.checkUniquized: val: model,key: model->key: ...**: Check if val is not exist in any document of any collection model.
 - **A.deleteObject: obj: keyPath: checkKey: checkValue** : loop deeply all object by the path checkKey and delete this object as it was  same checkValue.
-- **A.replaceObject: arr: keyPath: checkValue: replaceObject: startIndex** : Replace all objects in arrs with replaceObject from position startIndex that matched with keyPath and checkValue.
+- **A.replaceObject: arrs: keyPath: checkValue: replaceObject: replaceAll=true: startIndex** : Replace all objects in arrs with replaceObject from position startIndex that matched with keyPath and checkValue.
 
 
 #### Object Function
