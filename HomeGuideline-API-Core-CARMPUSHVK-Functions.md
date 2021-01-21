@@ -132,7 +132,12 @@ _note: when those function failed checked, it return undefined value._
 - **A.moveKObject: ... : fromkey, toKey : ...** : move key in object, unreturned result.
 - **A.deleteKObject: ...keyPaths** : delete key in object, no result.
 - **A.removeKObject: arrs: keySearch: matchedValue** : delete object in arrs when keySearch matched with matchedValue, unreturned result.
-- **A.cloneObject: fromKey: toKey** : clone to new object.
+- **A.cloneObject: obj: fromKey: toKey** : clone object obj to new object.
+
+
+#### Object Get Sub
+- **A.subObject: obj: size: skipFrom** : Get sub object from obj by size and skip from position (key position or subitem index).
+- **A.copyObject: obj: ...keys** : Create object by copt keys values of obj object.
 
 
 #### Object Sort
