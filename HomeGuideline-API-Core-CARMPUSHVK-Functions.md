@@ -308,6 +308,7 @@ Operator should be, + - * / % ^ << >> | max min ceil floor log exp sqrt rt.
 
 
 #### JSON File
+- **A.jsonToString: jsonObject** : Parse JSON object to String.
 - **A.jsonFromString: fromPath** : Parse object from JSON String.
 - **A.writeJSONFile: fromPath, jsonObject** : Write JSON object to file.
 - **A.readJSONFile: fromPath: defValue** : Read JSON object from file.
