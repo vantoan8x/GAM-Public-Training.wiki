@@ -116,17 +116,15 @@ _note: when those function failed checked, it return undefined value._
 - **A.listObject: obj: keyPath: checkKey: checkValue** : loop deeply all object by the path checkKey and collect this object as it was same checkValue.
 - **A.findObject: objs: keyPath: equalValue: startIndex=0** : Find objects in objs matched/equal to equalValue.
 - **A.findFirstObject: objs: keyPath: equalValue: startIndex=0** : Find first object in objs matched/equal to equalValue.
-
-
-
 - **A.verifyObject: model: obj:  ...keys** : verify object structure with defined model structure, and same as verifyInput function, (using 'key-' to remove this key, 'key' or 'key+' to keep this result key, 'key!' to require user must sent to server. Used with model record-type verify)
 - **A.unifyObject: obj** : Unified object for remove all duplicated object in array inside input object/pipeData.
 - **A.uniquizedObject: obj** : Uniquized all ObjectId string to ObjectId.
 - **A.deUniquizedObject: obj** : Deuniquized all ObjectId to ObjectId string.
 - **A.transArrayToObject: arrs: keyPath** : transform array to object by keypath.
 - **A.withObject: obj: keyPath: func** : loop deeply all object by the path and cal the func(Req, pipeData, ctx, parent, pkey) to process the found object.
-- **A.deleteObject: obj: keyPath: checkKey: checkValue** : loop deeply all object by the path checkKey and delete this object as it was  same checkValue.
 - **A.checkUniquized: val: model,key: model->key: ...**: Check if val is not exist in any document of any collection model.
+- **A.deleteObject: obj: keyPath: checkKey: checkValue** : loop deeply all object by the path checkKey and delete this object as it was  same checkValue.
+- **A.replaceObject: arr: keyPath: checkValue: replaceObject: startIndex** : Replace all objects in arrs with replaceObject from position startIndex that matched with keyPath and checkValue.
 
 
 #### Object Function
