@@ -313,7 +313,7 @@ Operator should be, + - * / % ^ << >> | max min ceil floor log exp sqrt rt.
 - **A.jsonToFile: fromPath: jsonObject: zipType** : Write JSON object to file.
 - **A.jsonFromFile: fromPath: defValue: zipType** : Read JSON object from file.
 - **A.jsonAppendFile: fromPath: jsonObject: zipType** : Append JSON object into JSON (Array Object) file.
-- note: zipType should be one of: false/empty, deflate, gzip or br.
+- note: zipType should be one of: false, empty, deflate, gzip or br.
 
 
 ***
