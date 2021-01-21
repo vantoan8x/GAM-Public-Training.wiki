@@ -114,6 +114,10 @@ _note: when those function failed checked, it return undefined value._
 - **A.groupObject: arrs: keyPath: restKeyName='rest'**: group obj in array/pipeData arrs by keyPath-value, return object.
 - **A.limitObject: arrs: keyPath, limitSize, skipFrom**: Limit the size of the object of key-path defined.
 - **A.listObject: obj: keyPath: checkKey: checkValue** : loop deeply all object by the path checkKey and collect this object as it was same checkValue.
+- **A.findObject: objs: keyPath: equalValue** : Find objects in objs matched/equal to equalValue.
+- **A.findFirstObject: objs: keyPath: equalValue** : Find first object in objs matched/equal to equalValue.
+
+
 
 - **A.verifyObject: model: obj:  ...keys** : verify object structure with defined model structure, and same as verifyInput function, (using 'key-' to remove this key, 'key' or 'key+' to keep this result key, 'key!' to require user must sent to server. Used with model record-type verify)
 - **A.unifyObject: obj** : Unified object for remove all duplicated object in array inside input object/pipeData.
