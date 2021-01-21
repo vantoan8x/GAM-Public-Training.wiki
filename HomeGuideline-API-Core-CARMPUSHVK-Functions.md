@@ -114,8 +114,8 @@ _note: when those function failed checked, it return undefined value._
 - **A.groupObject: arrs: keyPath: restKeyName='rest'**: group obj in array/pipeData arrs by keyPath-value, return object.
 - **A.limitObject: arrs: keyPath, limitSize, skipFrom**: Limit the size of the object of key-path defined.
 - **A.listObject: obj: keyPath: checkKey: checkValue** : loop deeply all object by the path checkKey and collect this object as it was same checkValue.
-- **A.findObject: objs: keyPath: equalValue** : Find objects in objs matched/equal to equalValue.
-- **A.findFirstObject: objs: keyPath: equalValue** : Find first object in objs matched/equal to equalValue.
+- **A.findObject: objs: keyPath: equalValue: startIndex=0** : Find objects in objs matched/equal to equalValue.
+- **A.findFirstObject: objs: keyPath: equalValue: startIndex=0** : Find first object in objs matched/equal to equalValue.
 
 
 
@@ -293,10 +293,10 @@ Operator should be, + - * / % ^ << >> | max min ceil floor log exp sqrt rt.
 - **A.readFile: filePath: mode='stream': defValue** : read file in location.
 - **A.pipeFile: filePath: defValue** : pipe file from location ($Res/ : for Resource folder in root src).
 - **A.createFolder: paths: recursive=false** : create folder by given path, created parent folder if not existed (recursive=true).
-- **A.readFolder: filePath: mode: recursive=false** : : or listFolder are same): read  folder content, mode is file, folder or any(default).
-- **A.copyFile: fromPath: toPath: recursive=true: removeSource=false** : Copy file/folder to another location, do it wit subfolder of not.
-- **A.moveFile: fromPath: toPath: recursive=true** : Move a file/folder to another place, do it with subfolder item or not.
-- **A.deleteFile: fromPath: recursive=true** : Delete file from a path
+- **A.readFolder: filePath: excepts: mode: recursive=false** : : or listFolder are same): read  folder content, mode is file, folder or any(default).
+- **A.copyFile: fromPath: toPath: excepts: recursive=true: removeSource=false** : Copy file/folder to another location, do it wit subfolder of not.
+- **A.moveFile: fromPath: toPath: excepts: recursive=true** : Move a file/folder to another place, do it with subfolder item or not.
+- **A.deleteFile: fromPath: excepts: recursive=true** : Delete file from a path
 - **A.fileInfor: fromPath: toPath** : Get file information.
 - **A.checkFileExist: fromPath: isFile** : Check filr existed ir not.
 - **A.checkPathSecure: ...filepaths** : Check file path has secure or not, example as .. or root splash /.
