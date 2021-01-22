@@ -248,7 +248,7 @@ Operator should be, + - * / % ^ << >> | max min ceil floor log exp sqrt rt.
 - **A.findByIdWIndex: routeSrcField: foreignField: targetCollection: groupField: routeTargetField** :
 
 #### Find Many
-- **A.findMany: collectionName: key: groupByKey: groupSaveKey** : find many items in database, key is key or object of object '$match' filter.
+- **A.findMany: collectionName: key: groupByKey: groupSaveKey: dateKey="createdAt": searchTextKey="title"** : find many items in database, key is key or object of object '$match' filter.
 - **A.findManyWIndex: routeSrcField: foreignField: targetCollection: groupField** :
 
 #### Find From Multiple Collection
