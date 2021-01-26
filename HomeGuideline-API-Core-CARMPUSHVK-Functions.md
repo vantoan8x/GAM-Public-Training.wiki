@@ -256,6 +256,11 @@ Operator should be, + - * / % ^ << >> | max min ceil floor log exp sqrt rt.
 - **A.findManyFrom: idValue: shouldUnion=true: model1,key1: model2,key2: model3,key3, ...** : Gather data (many/zero objects per collection) from many collection.key, return array (union = true) or object (union = false).
 
 
+#### Move/Copy Doucment from Model to Model
+- **A.copyById: idKey: fromCollection: toCollection** : Copy all data found by idKey from fromCollection model to toCollection model.
+- **A.moveById: idKey: fromCollection: toCollection** : Move all data found by idKey from fromCollection model to toCollection model.
+
+
 #### Update One
 - **A.updateById: collectionName: idKey='_id': updateData={}: shouldCreated=false** : update item in database, idKey is key of object '$match' filter, it insert updateData when not found and shouldCreated=true.
 - **A.updateByIdWIndex: routeSrcField: foreignField: targetCollection: groupField: routeTargetField: filterKey="_id", updatedData={}** :
