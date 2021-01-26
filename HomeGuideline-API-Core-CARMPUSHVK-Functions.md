@@ -257,8 +257,10 @@ Operator should be, + - * / % ^ << >> | max min ceil floor log exp sqrt rt.
 
 
 #### Move/Copy Doucment from Model to Model
-- **A.copyById: idKey: fromCollection: toCollection** : Copy all data found by idKey from fromCollection model to toCollection model.
-- **A.moveById: idKey: fromCollection: toCollection** : Move all data found by idKey from fromCollection model to toCollection model.
+- **A.copyById: idKey: fromCollection: toCollection** : Copy first data found by idKey from fromCollection model to toCollection model.
+- **A.moveById: idKey: fromCollection: toCollection** : Move first data found by idKey from fromCollection model to toCollection model.
+- **A.copyMany: idKey: fromCollection: toCollection** : Copy all data found by idKey from fromCollection model to toCollection model.
+- **A.moveMany: idKey: fromCollection: toCollection** : Move all data found by idKey from fromCollection model to toCollection model.
 
 
 #### Update One
