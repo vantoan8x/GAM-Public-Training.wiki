@@ -176,7 +176,7 @@ Operator should be, + - * / % ^ << >> | max min ceil floor log exp sqrt rt.
 - **A.sleep: second** : sleep in seconds.
 - **A.pause:** : pause application and wait for user action.
 - **A.pipeRoute: pipeName: objLoop** : Run pipeRoute with n time by array object objLoop.
-- **A.loopRoute: pipeName** : include another route by pipeName into this pipe line to run.
+- **A.loopRoute: pipeName: objs** : include another route by pipeName into this pipe line to run.
 - **A.decodeControlLetter: pipeLineName** : call another pipe function.
 - **A.responseObject: code=200: obj={}: returnRaw=false: forceStop=false** : Return object to client.
 
