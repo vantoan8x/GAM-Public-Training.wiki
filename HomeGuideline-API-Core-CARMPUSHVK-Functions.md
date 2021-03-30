@@ -186,6 +186,7 @@ Operator should be, + - * / % ^ << >> | max min ceil floor log exp sqrt rt.
 - **A.replaceString: stringParam: searchString: replaceString** :
 - **A.formatString: formatString: ...params** : return format/replace string '{{index|name}}', return new string.
 - **A.appendString: strs: append** : add append string at the end of strs, and return strs.
+- **A.templateString: obj: templateString** : Generate string by template string and obj data.
 
 
 #### Inline Function
