@@ -190,6 +190,14 @@ Operator should be, + - * / % ^ << >> | max min ceil floor log exp sqrt rt.
 - **A.templateString: obj: templateString** : Generate string by template string and obj data.
 
 
+#### Date Function
+- **A.dateRangeFromDays: fromDate: toDate: checkOnlyDay=true** : Get list range of date fromDate toDate.
+- **A.dateRangeFromMonth: month: year=currentYear** : Get list range of date in a month.
+- **A.dateRangeFromWeek: week: year=currentYear** : Get list range of date in a week.
+- **A.dateFromDay: date: year: month: day: hour: minute: second** : Create and return a Date type from date items.
+- **A.dateComponent: date** : Create date component from date (Date or string type)and return every component item of date as year, month, day, hour, minute, second, milisecons, week, dayInWeek, interval, and string.
+
+
 #### Inline Function
 - **A.checkMention: newString: oldString: userModel="user": teamModel="team"** : check and return object list for team, user and shortName.
 
