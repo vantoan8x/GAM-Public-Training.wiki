@@ -196,7 +196,8 @@ Operator should be, + - * / % ^ << >> | max min ceil floor log exp sqrt rt.
 - **A.dateRangeFromWeek: week: year=currentYear** : Get list range of date in a week.
 - **A.dateFromDay: date: year: month: day: hour: minute: second** : Create and return a Date type from date items.
 - **A.dateComponent: date** : Create date component from date (Date or string type)and return every component item of date as year, month, day, hour, minute, second, milisecons, week, dayInWeek, interval, and string.
-- **A.dateFillInArray: arrs: fromDate: toDate: dateKeyPath: defaultObject: sortAscending=true** : fill the default object into arrs as there is no object that make day sequence, then sort object by sortAccending.
+- **A.dateFillDay: arrs: fromDate: toDate: dateKeyPath: defaultObject: sortAscending=true** : Fill the default object into arrs as there is no object that make day sequence, then sort object by sortAccending.
+- **A.dateFillWeek: arrs: fromWeek: toWeek: weekKeyPath: defaultObject: sortAscending=true** : Fill the default object into arrs as there is no object that make week sequence, then sort object by sortAccending.
 - **A.dateCompare: date1: date2: compareDayOnly=true** : Compare date1 and date2 return 0 if they equal, 1 if date2 > date1, else return -1 if  date2 < date1.
 
 
