@@ -247,10 +247,10 @@ Operator should be, + - * / % ^ << >> | max min ceil floor log exp sqrt rt.
 
 
 #### Database Sub Object
-- **A.findSubItem: colName: idKey: keyPath: itemPath: groupKey: ...projectKeys** : Find object in an array in document.
-- **A.updateSubItem: colName: idKey: keyPath: itemValue: itemPath: shouldReplace=false** : Update sub object itemValue in array of found document.
+- **A.findSubItem: colName: idKey: keyPath: itemIdKey=_id: groupKey: ...projectKeys** : Find object in an array in document, itemIdKey is the item value of keyPath-value.
+- **A.updateSubItem: colName: idKey: keyPath: itemValue: itemPath=_id: isArraySubItem=true: shouldReplace=false** : Update sub object itemValue in array of found document.
 - **A.insertSubItem: colName: idKey: keyPath: itemValue** : Insert sub object itemValue into array of found document.
-- **A.removeSubItem: colName: idKey: keyPath: itemValue: itemPath** : Remove sub object itemValue from array of found document by keyPath (include itemPath if specific).
+- **A.removeSubItem: colName: idKey: keyPath: itemValue: itemPath=_id** : Remove sub object itemValue from array of found document by keyPath (include itemPath if specific).
 
  
 #### Insert One
