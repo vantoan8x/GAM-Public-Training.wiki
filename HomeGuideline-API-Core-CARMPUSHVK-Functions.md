@@ -138,6 +138,8 @@ _note: when those function failed checked, it return undefined value._
 - **A.removeKObject: arrs: keySearch: matchedValue** : delete object in arrs when keySearch matched with matchedValue, unreturned result.
 - **A.keepKObject: obj: ...keyPaths** : clear all other keys of this obj, only keeps keys in keyPaths.
 - **A.cloneObject: obj: fromKey: toKey** : clone object obj to new object.
+- **A.verifyKObject: object: ...:key: function: params: defaultValue:...** : Verify key value type of object.
+- **A.assertKObject: object: ...:key: function: params: defaultValue:...** : key value type of object.
 
 
 #### Object Get Sub
