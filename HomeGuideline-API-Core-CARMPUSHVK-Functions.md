@@ -73,7 +73,7 @@
 - **A.isAlphaNumeric(min = -1, max = -1)**: check if alpha string or numeric.
 - **A.isHexa(length)**: check if it is hexadecimal number, and limit length if specific.
 - **A.isUserName()**: check if it is username.
-- **A.isShortName(length=1024, model1:keyPath1, model2, model3:keypath3, ...(modelN:keyPathN))**: check if it is shortName and uniquized, all model->keyPath could not contain same value.
+- **A.isShortName(length=1024, collectionName, model1:keyPath1, model2, model3:keypath3, ...(modelN:keyPathN))**: check if it is shortName and uniquized, all model->keyPath could not contain same value.
 - **A.isCommitMessage()**: check if it is git commit message.
 - **A.isGitBranch()**: check if it is git name.
 - **A.isIP()**: check if ip address.
@@ -138,7 +138,7 @@ _note: when those function failed checked, it return undefined value._
 - **A.removeKObject: arrs: keySearch: matchedValue** : delete object in arrs when keySearch matched with matchedValue, unreturned result.
 - **A.keepKObject: obj: ...keyPaths** : clear all other keys of this obj, only keeps keys in keyPaths.
 - **A.cloneObject: obj: fromKey: toKey** : clone object obj to new object.
-- **A.verifyKObject: obj: stopOnFailed=true: ...: key: keyModels:...** : Verify (stopOnFailed=true, exit flow) key value type of object.
+- **A.verifyKObject: obj: stopOnFailed=false: ...: key: keyModels:...** : Verify (if stopOnFailed=true of keyname with "!" force, exit flow) key value type of object.
 
 
 #### Object Get Sub
