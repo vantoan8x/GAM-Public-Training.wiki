@@ -138,7 +138,7 @@ _note: when those function failed checked, it return undefined value._
 - **A.removeKObject: arrs: keySearch: matchedValue** : delete object in arrs when keySearch matched with matchedValue, unreturned result.
 - **A.keepKObject: obj: ...keyPaths** : clear all other keys of this obj, only keeps keys in keyPaths.
 - **A.cloneObject: obj: fromKey: toKey** : clone object obj to new object.
-- **A.verifyKObject: obj: stopOnFailed=false: ...: key: keyModels:...** : Verify (if stopOnFailed=true of keyname with "!" force, exit flow) key value type of object.
+- **A.verifyKObject: obj: ...: key: keyModels:...** : Verify (if keyname with suffix "!" force to exit flow if invalid assert) key value type of object.
 
 
 #### Object Get Sub
