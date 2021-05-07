@@ -203,6 +203,8 @@ Operator should be, + - * / % ^ << >> | max min ceil floor log exp sqrt rt.
 - **A.dateCompare: date1: date2: compareDayOnly=true** : Compare date1 and date2 return 0 if they equal, 1 if date2 > date1, else return -1 if  date2 < date1.
 - **A.dateMinMax: arrs: keyPaths** : find minDate and maxDate from the object or array with specific keyPaths.
 - **A.dateFillDayIndex: arrs: startDate: ...[keyPath, saveIndeKeyPath]...** : fill date index (start from 0) by compare it with startDate (by number of day).
+- **A.getNumberDay: fromDate: toDate** : return number of day between toDate - fromDate.
+
 
 
 #### Inline Function
