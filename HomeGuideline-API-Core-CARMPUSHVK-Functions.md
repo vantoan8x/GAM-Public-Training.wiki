@@ -204,7 +204,7 @@ Operator should be, + - * / % ^ << >> | max min ceil floor log exp sqrt rt.
 - **A.dateMinMax: arrs: weekBoundary=false, keyPaths** : find minDate and maxDate from the object or array with specific keyPaths.
 - **A.dateFillDayIndex: arrs: startDate: scale=1.0, ...[keyPath, saveIndeKeyPath]...** : fill date index (start from 0) by compare it with startDate (by number of day), scale could be 1, 7, or 30.
 - **A.getNumberDay: fromDate: toDate** : return number of day between toDate - fromDate.
-
+- **A.weekRangeFromDate: date** : get range day of a week by date type.
 
 
 #### Inline Function
