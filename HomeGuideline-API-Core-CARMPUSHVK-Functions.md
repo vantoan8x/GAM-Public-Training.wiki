@@ -201,7 +201,7 @@ Operator should be, + - * / % ^ << >> | max min ceil floor log exp sqrt rt.
 - **A.dateFillDay: arrs: fromDate: toDate: dateKeyPath: defaultObject: sortAscending=true** : Fill the default object into arrs as there is no object that make day sequence, then sort object by sortAccending.
 - **A.dateFillWeek: arrs: fromWeek: toWeek: weekKeyPath: defaultObject: sortAscending=true** : Fill the default object into arrs as there is no object that make week sequence, then sort object by sortAccending.
 - **A.dateCompare: date1: date2: compareDayOnly=true** : Compare date1 and date2 return 0 if they equal, 1 if date2 > date1, else return -1 if  date2 < date1.
-- **A.dateMinMax: arrs: keyPaths** : find minDate and maxDate from the object or array with specific keyPaths.
+- **A.dateMinMax: arrs: weekBoundary=false, keyPaths** : find minDate and maxDate from the object or array with specific keyPaths.
 - **A.dateFillDayIndex: arrs: startDate: scale=1.0, ...[keyPath, saveIndeKeyPath]...** : fill date index (start from 0) by compare it with startDate (by number of day), scale could be 1, 7, or 30.
 - **A.getNumberDay: fromDate: toDate** : return number of day between toDate - fromDate.
 
