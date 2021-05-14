@@ -279,13 +279,15 @@ Operator should be, + - * / % ^ << >> | max min ceil floor log exp sqrt rt.
 - **A.findManyFrom: idValue: shouldUnion=true: model1,key1: model2,key2: model3,key3, ...** : Gather data (many/zero objects per collection) from many collection.key, return array (union = true) or object (union = false).
 
 
-#### Move/Copy Doucment from Model to Model
+#### Move/Copy Document from Model to Model
 - **A.copyById: idKey: fromCollection: toCollection: +/-: projectKeys: ...** : Copy first data found by idKey from fromCollection model to toCollection model.
 - **A.moveById: idKey: fromCollection: toCollection: +/-: projectKeys: ...** : Move first data found by idKey from fromCollection model to toCollection model.
 - **A.copyMany: idKey: fromCollection: toCollection: +/-: projectKeys: ...** : Copy all data found by idKey from fromCollection model to toCollection model.
 - **A.moveMany: idKey: fromCollection: toCollection: +/-: projectKeys: ...** : Move all data found by idKey from fromCollection model to toCollection model.
 - Note: "+/-: projectKeys: ..." is the projects keys likes projectKeys in refactorObject / verifyInput.
 
+#### Collection Key
+- **A.removeModelKey: collectionName: idKey='_id': ...listKeys** : Delete model key listKeys for all document matched with filtered by idKey.
 
 #### Update One
 - **A.updateById: collectionName: idKey='_id': updateData={}: shouldCreated=false** : update item in database, idKey is key of object '$match' filter, it insert updateData when not found and shouldCreated=true.
