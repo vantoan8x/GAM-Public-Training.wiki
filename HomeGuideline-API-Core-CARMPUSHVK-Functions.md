@@ -288,6 +288,8 @@ Operator should be, + - * / % ^ << >> | max min ceil floor log exp sqrt rt.
 
 #### Collection Key
 - **A.removeModelKey: collectionName: idKey='_id': ...listKeys** : Delete model key listKeys for all document matched with filtered by idKey.
+- **A.assertModelObject: collectionName: idKey='_id': failedObject** : Assert model object with condition idKey.
+
 
 #### Update One
 - **A.updateById: collectionName: idKey='_id': updateData={}: shouldCreated=false** : update item in database, idKey is key of object '$match' filter, it insert updateData when not found and shouldCreated=true.
