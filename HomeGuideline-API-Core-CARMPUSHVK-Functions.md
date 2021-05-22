@@ -263,7 +263,7 @@ Operator should be, + - * / % ^ << >> | max min ceil floor log exp sqrt rt.
 - **A.insertOneWIndex: srcCollection: localField: foreignField: targetCollection: groupField: obj** :
 
 #### Insert Many
-- **A.insertMany: collectionName: objs** : insert many items (objs or pipeData) into Database.
+- **A.insertMany: collectionName: insertedData: limitedSize=10** : insert many items (insertedData or pipeData) into Database collectionName.
 - **A.insertManyWIndex: srcCollection: localField: foreignField: targetCollection: groupField: objs** :
 
 #### Find One
@@ -292,19 +292,19 @@ Operator should be, + - * / % ^ << >> | max min ceil floor log exp sqrt rt.
 
 
 #### Update One
-- **A.updateById: collectionName: idKey='_id': updateData={}: shouldCreated=false** : update item in database, idKey is key of object '$match' filter, it insert updateData when not found and shouldCreated=true.
+- **A.updateById: collectionName: updateData: idKey='_id': shouldCreated=false** : update item in database, idKey is key of object '$match' filter, it insert updateData when not found and shouldCreated=true.
 - **A.updateByIdWIndex: routeSrcField: foreignField: targetCollection: groupField: routeTargetField: filterKey="_id", updatedData={}** :
 
 #### Update Many
-- **A.updateMany: collectionName: key='_id': updateData={}** : update many items in database, key is key of object '$match' filter
+- **A.updateMany: collectionName: updateData: key='_id': limitedSize=10: shouldCreated=false** : update many items in database, key is key of object '$match' filter, create new item if object not found (when shouldCreated=true).
 - **A.updateManyWIndex: routeSrcField: foreignField: targetCollection: groupField: routeTargetField: filterKey='_id': updateData={}** :
 
 #### Delete One
-- **A.deleteById: collectionName: idKey='_id': hardDelete=true** : delete item in database, idKey is key of object '$match' filter.
+- **A.deleteById: collectionName: updateData: idKey='_id': hardDelete=true** : delete item in database, idKey is key of object '$match' filter.
 - **A.deleteByIdWIndex: routeSrcField: foreignField: targetCollection: groupField: routeTargetField: hardDelete=true: filterKey='_id'** :
 
 #### Delete Many
-- **A.deleteMany: collectionName: key="_id": hardDelete=true** : delete many items in database, key is key or object of object '$match' filter
+- **A.deleteMany: collectionName: deletedData: key="_id": limitedSize=10: hardDelete=true** : delete many items in database, key is key or object of object '$match' filter
 - **A.deleteManyWIndex: routeSrcField: foreignField: targetCollection: groupField: routeTargetField: hardDelete=true: filterKey='_id'** :
 
 #### Find/Delete All
