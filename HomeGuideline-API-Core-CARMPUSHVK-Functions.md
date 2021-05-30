@@ -194,18 +194,18 @@ Operator should be, + - * / % ^ << >> | max min ceil floor log exp sqrt rt.
 
 #### Date Function
 - **A.dateRangeFromDays: fromDate: toDate: checkOnlyDay=true** : Get list range of date fromDate toDate.
-- **A.dateRangeFromMonth: month: year=currentYear: fillFitCalender=false** : Get list range of date in a month, if fillFitCalender true, it will fill some days at begining and ending to match calendar 7 cells frame.
-- **A.dateRangeFromWeek: week: year=currentYear** : Get list range of date in a week.
+- **A.dateRangeFromMonth: month: year=currentYear: fillFitCalender=false: sunDayIsFirstDay=true** : Get list range of date in a month, if fillFitCalender true, it will fill some days at begining and ending to match calendar 7 cells frame.
+- **A.dateRangeFromWeek: week: year=currentYear: sunDayIsFirstDay=true** : Get list range of date in a week.
 - **A.dateFromDay: date: year: month: day: hour: minute: second** : Create and return a Date type from date items.
-- **A.dateComponent: date** : Create date component from date (Date or string type)and return every component item of date as year, month, day, hour, minute, second, milisecons, week, dayInWeek, interval, and string.
+- **A.dateComponent: date: sunDayIsFirstDay=true** : Create date component from date (Date or string type)and return every component item of date as year, month, day, hour, minute, second, milisecons, week, dayInWeek, interval, and string.
 - **A.dateFillDay: arrs: fromDate: toDate: dateKeyPath: defaultObject: sortAscending=true** : Fill the default object into arrs as there is no object that make day sequence, then sort object by sortAccending.
 - **A.dateFillWeek: arrs: fromWeek: toWeek: weekKeyPath: defaultObject: sortAscending=true** : Fill the default object into arrs as there is no object that make week sequence, then sort object by sortAccending.
 - **A.dateCompare: date1: date2: compareDayOnly=true** : Compare date1 and date2 return 0 if they equal, 1 if date2 > date1, else return -1 if  date2 < date1.
-- **A.dateMinMax: arrs: weekBoundary=false, keyPaths** : find minDate and maxDate from the object or array with specific keyPaths.
+- **A.dateMinMax: arrs: weekBoundary=false: sunDayIsFirstDay=true: keyPaths** : find minDate and maxDate from the object or array with specific keyPaths.
 - **A.dateFillDayIndex: arrs: startDate: scale=1.0, adjust=0.0, ...[keyPath, saveIndeKeyPath]...** : fill date index (start from 0) by compare it with startDate (by number of day), scale could be 1, 7, or 30, adjust means adding value of adjust into result.
 - **A.getNumberDay: fromDate: toDate** : return number of day between toDate - fromDate.
-- **A.weekRangeFromDate: date** : get range day of a week by date type.
-- **A.monthRangeFromDate: date: fillFitCalender=false** : get range day of a month, or a calendar month by date type.
+- **A.weekRangeFromDate: date: sunDayIsFirstDay=true** : get range day of a week by date type.
+- **A.monthRangeFromDate: date: fillFitCalender=false: sunDayIsFirstDay=true** : get range day of a month, or a calendar month by date type.
 - **A.yearRangeFromDate: date** : get range day of a year by date type.
 
 
