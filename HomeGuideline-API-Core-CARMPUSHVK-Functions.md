@@ -194,7 +194,7 @@ Operator should be, + - * / % ^ << >> | max min ceil floor log exp sqrt rt.
 
 #### Date Function
 - **A.dateRangeFromDays: fromDate: toDate: checkOnlyDay=true** : Get list range of date fromDate toDate.
-- **A.dateRangeFromMonth: month: year=currentYear: fillFitCalender=false: sunDayIsFirstDay=true** : Get list range of date in a month, if fillFitCalender true, it will fill some days at begining and ending to match calendar 7 cells frame.
+- **A.dateRangeFromMonth: month: year=currentYear: fillFitCalendar=false: sunDayIsFirstDay=true** : Get list range of date in a month, if fillFitCalendar true, it will fill some days at begining and ending to match calendar 7 cells frame.
 - **A.dateRangeFromWeek: week: year=currentYear: sunDayIsFirstDay=true** : Get list range of date in a week.
 - **A.dateFromDay: date: year: month: day: hour: minute: second** : Create and return a Date type from date items.
 - **A.dateComponent: date: sunDayIsFirstDay=true** : Create date component from date (Date or string type)and return every component item of date as year, month, day, hour, minute, second, milisecons, week, dayInWeek, interval, and string.
@@ -205,7 +205,7 @@ Operator should be, + - * / % ^ << >> | max min ceil floor log exp sqrt rt.
 - **A.dateFillDayIndex: arrs: startDate: scale=1.0, adjust=0.0, ...[keyPath, saveIndeKeyPath]...** : fill date index (start from 0) by compare it with startDate (by number of day), scale could be 1, 7, or 30, adjust means adding value of adjust into result.
 - **A.getNumberDay: fromDate: toDate** : return number of day between toDate - fromDate.
 - **A.weekRangeFromDate: date: sunDayIsFirstDay=true** : get range day of a week by date type.
-- **A.monthRangeFromDate: date: fillFitCalender=false: sunDayIsFirstDay=true** : get range day of a month, or a calendar month by date type.
+- **A.monthRangeFromDate: date: fillFitCalendar=false: sunDayIsFirstDay=true** : get range day of a month, or a calendar month by date type.
 - **A.yearRangeFromDate: date** : get range day of a year by date type.
 
 
