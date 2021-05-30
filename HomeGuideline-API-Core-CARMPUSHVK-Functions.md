@@ -205,6 +205,8 @@ Operator should be, + - * / % ^ << >> | max min ceil floor log exp sqrt rt.
 - **A.dateFillDayIndex: arrs: startDate: scale=1.0, adjust=0.0, ...[keyPath, saveIndeKeyPath]...** : fill date index (start from 0) by compare it with startDate (by number of day), scale could be 1, 7, or 30, adjust means adding value of adjust into result.
 - **A.getNumberDay: fromDate: toDate** : return number of day between toDate - fromDate.
 - **A.weekRangeFromDate: date** : get range day of a week by date type.
+- **A.monthRangeFromDate: date: fillFitCalender=false** : get range day of a month, or a calendar month by date type.
+- **A.yearRangeFromDate: date** : get range day of a year by date type.
 
 
 #### Inline Function
