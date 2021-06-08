@@ -85,7 +85,7 @@
 - **A.isColor()**: check if is rgb color.
 - **A.isAlphaColor()**: check if is rgba color.
 - **A.isRandom(min, max, floor = false)**: Randomize a number from min to max, floor is flag to cut to interger.
-- **A.isAny()**: don't/ignore check, any type of data.
+- **A.isAny(size=1024)**: check any type of data, but byte length lower or equal to size (default 1024 bytes).
 - **A.noneCheck()**: don't/ignore check.
 
 _note: when those function failed checked, it return undefined value._
