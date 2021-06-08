@@ -225,6 +225,7 @@ Operator should be, + - * / % ^ << >> | max min ceil floor log exp sqrt rt.
 
 - **A.checkPathPermission: rolePathModel: listPaths: listKeys: allDocument=false** : Check if those paths on listPaths break the list key in model rolePathModel;
 - **A.getUserTeam: projectId: userId** : Get list Teams of this userId/or current logged in user in projectId or current project.
+- **A.logActivity: colName="activity", type, subType, refId="_id", content, oldContent, userId="logged user", projectId="currentProject"): Lof this activity as a record into database.
 
 
 #### Tree Cache
