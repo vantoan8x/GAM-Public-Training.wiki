@@ -321,6 +321,11 @@ Operator should be, + - * / % ^ << >> | max min ceil floor log exp sqrt rt.
 - **A.populate: ... : collectionName: localField: foreignField='_id': saveAsKey:'+/-': projectKeys : ...** : populate the reference object from collectionName model.
 
 
+***
+
+#### Pagination
+- **A.getPaginate: defStart=0: defLength=25: defIndex=0** : get pagination information.
+
 
 ***
 
