@@ -325,6 +325,7 @@ Operator should be, + - * / % ^ << >> | max min ceil floor log exp sqrt rt.
 
 #### Pagination
 - **A.getPaginate: defStart=0: defLength=25: defIndex=0** : get pagination information.
+- **A.getMatchQuery: idKey: optionData** : get Match query for database.
 
 
 ***
