@@ -100,7 +100,7 @@ _note: when those function failed checked, it return undefined value._
 - **A.modifyObject: obj:  ...keys** : same as verifyInput, but dont use model verify.
 - **A.shadowObject: ...objs** : shadow one sub-key level all objs object.
 - **A.mergeObject: obj0: ...obj1** : merge one sub-key level all objN into obj0.
-- **A.mergeFreeObject: obj0: ...obj1** : merge all key, subkey in objN into obj0.
+- **A.mergeFreeObject: arraySameIndex=false, obj0: ...obj1** : merge all key, subkey in objN into obj0.
 
 - **A.trimObject: obj: trimEmptyString=true: trimEmptyObject=true** : remove all empty key-path value.
 - **A.flatObject: obj: maxLevel=0** : flat all object and sub object to one level array.
@@ -330,17 +330,20 @@ Operator should be, + - * / % ^ << >> | max min ceil floor log exp sqrt rt.
 - **A.readFile: filePath: mode='stream': defValue** : read file in location.
 - **A.pipeFile: filePath: defValue** : pipe file from location ($Res/ : for Resource folder in root src).
 - **A.createFolder: paths: recursive=false** : create folder by given path, created parent folder if not existed (recursive=true).
-- **A.readFolder: filePath: excepts: mode: recursive=false** : : or listFolder are same): read  folder content, mode is file, folder or any(default).
+- **A.readFolder: filePath: excepts: mode: shortInfo=true: recursive=false** : : or listFolder are same): read  folder content, mode is file, folder or any(default).
 - **A.copyFile: fromPath: toPath: excepts: recursive=true: removeSource=false** : Copy file/folder to another location, do it wit subfolder of not.
 - **A.moveFile: fromPath: toPath: excepts: recursive=true** : Move a file/folder to another place, do it with subfolder item or not.
 - **A.deleteFile: fromPath: excepts: recursive=true** : Delete file from a path
-- **A.fileInfor: fromPath: toPath** : Get file information.
+- **A.fileInfor: filePath: shortInfo=true** : Get file information.
 - **A.checkFileExist: fromPath: isFile** : Check filr existed ir not.
 - **A.checkPathSecure: ...filepaths** : Check file path has secure or not, example as .. or root splash /.
 - **A.fileComponent: filepath** : split filepath to component (ext, name, base, path).
 - **A.pathJoin: ...paths** : Join all paths and return joined path.
 - **A.pathSplit: path** : Split path into component of folders.
 - **A.getDocumentFolder: colName: fromPath: recursive=1: value=false: ...permitKeys** : get list Document from database by fromPath, deeply level with recursive, by value from all key permitKeys.
+- **A.getSavedFilePath: path: savePath=""** : get saved path from current context config.
+- **A.keepOnlyFileExist: paths: isFile = false** : keep only file or path being existed in the list of paths.
+
 
 #### File Zip
 - **A.zipFile: fromPath: toPath: password='': excepts** : Zip a file or folder to toPath.
