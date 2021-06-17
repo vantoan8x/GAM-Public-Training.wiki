@@ -371,7 +371,7 @@ Operator should be, + - * / % ^ << >> | max min ceil floor log exp sqrt rt.
 ***
 
 #### Git File API
-- **A.gitShell: replaceObject: cmd: ...params** : call git shell for checking push, pull.
+- **A.gitShell: replaceObject: cmd: replaceParam, shellOption** : call git shell for checking push, pull.
 - **A.getKeyFinger: keyData** : get SSH Finger from string, or file.
 
 
