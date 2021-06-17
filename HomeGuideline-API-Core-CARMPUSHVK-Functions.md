@@ -75,6 +75,7 @@
 - **A.isUserName()**: check if it is username.
 - **A.isShortName(length=1024, collectionName, model1:keyPath1, model2, model3:keypath3, ...(modelN:keyPathN))**: check if it is shortName and uniquized, all model->keyPath could not contain same value.
 - **A.isCommitMessage()**: check if it is git commit message.
+- **A.isGitHash()**: check if it is git commit hash.
 - **A.isGitBranch()**: check if it is git name.
 - **A.isIP()**: check if ip address.
 - **A.isMAC()**: check if MAC address.
