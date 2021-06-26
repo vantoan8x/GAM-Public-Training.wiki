@@ -375,7 +375,7 @@ Operator should be, + - * / % ^ << >> | max min ceil floor log exp sqrt rt.
 ***
 
 #### Shell System Script
-- **A.shellExec: cmd: showLog=false** : Run system command.
+- **A.shellExec: cmd: option={}: showLog=false** : Run system command.
 
 
 ***
