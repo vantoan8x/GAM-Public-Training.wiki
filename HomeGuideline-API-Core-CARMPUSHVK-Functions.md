@@ -191,6 +191,10 @@ Operator should be, + - * / % ^ << >> | max min ceil floor log exp sqrt rt.
 - **A.formatString: formatString: ...params** : return format/replace string '{{index|name}}', return new string.
 - **A.appendString: strs: append** : add append string at the end of strs, and return strs.
 - **A.templateString: obj: templateString** : Generate string by template string and obj data.
+- **A.md5: str** : get md5 of a string.
+- **A.md5: str** : get md5 of a string.
+- **A.toBase64: str** : get base64 string from string str.
+- **A.fromBase64: str** : get string from base64 string str.
 
 
 #### Date Function
@@ -236,10 +240,10 @@ Operator should be, + - * / % ^ << >> | max min ceil floor log exp sqrt rt.
 
 #### Cache Object
 - **A.getDBCachedObject: modelName: id: unCached=false: exFilter** : get cached object of from db object.
-- **A.setCachedObject: model: key: obj: expired** :
-- **A.getCachedObject: model: key** :
-- **A.setKValue: key: val: expired** :
-- **A.getKValue: key** :
+- **A.setCachedObject: model: key: obj: expired** : set cache object into cached system.
+- **A.getCachedObject: model: key** : get cache in cached system.
+- **A.setKValue: key: val: expired: rawCached** : set cache object into Redis and cached system.
+- **A.getKValue: key: rawCached** : get cache in Redis and cached system.
 
 
 #### Adjust Object I/O
