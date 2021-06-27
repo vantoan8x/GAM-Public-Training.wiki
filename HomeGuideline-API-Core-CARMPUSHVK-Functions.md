@@ -368,6 +368,7 @@ Operator should be, + - * / % ^ << >> | max min ceil floor log exp sqrt rt.
 - **A.jsonToFile: fromPath: jsonObject: zipType** : Write JSON object to file.
 - **A.jsonFromFile: fromPath: defValue: zipType** : Read JSON object from file.
 - **A.jsonFromTemplate: obj: template** : Generate json object by user view template defined or json string/object.
+- **A.jsonFromAssign: str: lowerKey** : Parse object from cofnig assign String (a=value in every line).
 - **A.jsonAppendFile: fromPath: jsonObject: zipType** : Append JSON object into JSON (Array Object) file.
 - note: zipType should be one of: false, empty, deflate, gzip or br.
 
