@@ -322,6 +322,7 @@ Operator should be, + - * / % ^ << >> | max min ceil floor log exp sqrt rt.
 #### Mongo Commmon
 - **A.ID: id** :
 - **A.aggregate: collectionName: ... : queryCmds : ...** : Aggregate data pipe from collectionName model.
+- **A.aggregateOne: collectionName: ... : queryCmds : ...** : Aggregate data pipe from collectionName model, and return just one first item.
 - **A.populate: ... : collectionName: localField: foreignField='_id': saveAsKey:'+/-': projectKeys : ...** : populate the reference object from collectionName model.
 
 
