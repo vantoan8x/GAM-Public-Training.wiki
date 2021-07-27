@@ -427,8 +427,8 @@ udpData = {
 ***
 
 ### Chat send message, let enable (route/controller).config.imChat
-- **Req.func.sendMessage: eventType: users: data** : send chat message to specific list users Id.
-
+- **Req.func.sendMessage: eventType, users: data: exceptUsers** : send chat message to specific list users Id.
+- **Req.func.sendGroupMessage: eventType: users: data, exceptUsers** : send chat message to specific list group Id.
 
 ***
 
