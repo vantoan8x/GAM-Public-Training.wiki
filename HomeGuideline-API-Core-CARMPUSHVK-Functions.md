@@ -125,6 +125,7 @@ _note: when those function failed checked, it return undefined value._
 - **A.uniquizedObject: obj** : Uniquized all ObjectId string to ObjectId.
 - **A.deUniquizedObject: obj** : Deuniquized all ObjectId to ObjectId string.
 - **A.transArrayToObject: arrs: keyPath** : transform array to object by keypath.
+- **A.collectKVToObject: arrs: key: keyName: valueName,** : Transform array to object by {[keyName]: valueName}.
 - **A.withObject: obj: keyPath: func** : loop deeply all object by the path and cal the func(Req, pipeData, ctx, parent, pkey) to process the found object.
 - **A.checkUniquized: val: model,key: model->key: ...**: Check if val is not exist in any document of any collection model.
 - **A.deleteObject: obj: keyPath: checkKey: checkValue** : loop deeply all object by the path checkKey and delete this object as it was  same checkValue.
@@ -427,8 +428,10 @@ udpData = {
 ***
 
 ### Chat send message, let enable (route/controller).config.imChat
-- **Req.func.sendMessage: eventType, users: data: exceptUsers** : send chat message to specific list users Id.
-- **Req.func.sendGroupMessage: eventType: users: data, exceptUsers** : send chat message to specific list group Id.
+- **(A|Req.func).sendChatUser: eventType, userIds: data: exceptUsers** : send chat message to specific list users Id.
+- **(A|Req.func).sendChatGroup: eventType: groupIds: data, exceptUsers** : send chat message to specific list group Id.
+- **(A|Req.func).sendChatSocket: eventType: sockDeviceIds: data, exceptDeviceTokens** : send chat message to specific list socket Id.
+- **(A|Req.func).getChatGroupDetail: groupModel, groupId**: get group detail.
 
 ***
 
