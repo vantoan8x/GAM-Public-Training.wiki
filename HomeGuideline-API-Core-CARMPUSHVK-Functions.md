@@ -125,7 +125,7 @@ _note: when those function failed checked, it return undefined value._
 - **A.uniquizedObject: obj** : Uniquized all ObjectId string to ObjectId.
 - **A.deUniquizedObject: obj** : Deuniquized all ObjectId to ObjectId string.
 - **A.transArrayToObject: arrs: keyPath** : transform array to object by keypath.
-- **A.collectKVToObject: arrs: key: keyName: valueName,** : Transform array to object by {[keyName]: valueName}.
+- **A.collectKVToObject: arrs: key: keyName: valueName** : Transform array to object by {[keyName]: valueName}.
 - **A.withObject: obj: keyPath: func** : loop deeply all object by the path and cal the func(Req, pipeData, ctx, parent, pkey) to process the found object.
 - **A.checkUniquized: val: model,key: model->key: ...**: Check if val is not exist in any document of any collection model.
 - **A.deleteObject: obj: keyPath: checkKey: checkValue** : loop deeply all object by the path checkKey and delete this object as it was  same checkValue.
