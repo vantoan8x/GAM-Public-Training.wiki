@@ -180,7 +180,7 @@ Operator should be, + - * / % ^ << >> | max min ceil floor log exp sqrt rt.
 - **A.jsScript: objContext: jsScript** : Run script in context objContext global.
 - **A.sleep: second** : sleep in seconds.
 - **A.pause:** : pause application and wait for user action.
-- **A.pipeRoute: pipeName: routeName** : Run pipeRoute with n time by array object objLoop.
+- **A.pipeRoute: pipeName: routeName: freezeBody=false** : Run pipeRoute with n time by array object objLoop, freezeBody can be object or true, false.
 - **A.loopRoute: pipeName: loopObjs** : include another route by pipeName into this pipe line to run.
 - **A.decodeControlLetter: pipeLineName** : call another pipe function.
 - **A.responseObject: code=200: obj={}: returnRaw=false: forceStop=false** : Return object to client.
