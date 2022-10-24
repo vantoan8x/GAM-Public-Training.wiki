@@ -249,7 +249,7 @@ Operator should be, + - * / % ^ << >> | max min ceil floor log exp sqrt rt.
 
 
 #### Adjust Object I/O
-- **A.verifyInput: collectionName: ...keys** : 'key-' to remove this key, 'key' or 'key+' to keep this result key, 'key!' to require user must sent to server. Used with model record-type verify.
+- **A.verifyInput: object: collectionName: ...keys** : 'key-' to remove this key, 'key' or 'key+' to keep this result key, 'key!' to require user must sent to server. Used with model record-type verify.
 - **A.refactorOutput: bodyData: ...keys** : same as verifyInput param, but dont valid 'key!'.
 
 
