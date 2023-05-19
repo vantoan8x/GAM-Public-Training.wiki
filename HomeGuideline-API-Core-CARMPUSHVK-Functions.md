@@ -245,7 +245,7 @@ Operator should be, + - * / % ^ << >> | max min ceil floor log exp sqrt rt.
 - **A.setCachedObject: model: key: obj: expired** : set cache object into cached system.
 - **A.getCachedObject: model: key** : get cache in cached system.
 - **A.setKValue: key: val: expired: rawCached** : set cache object into Redis and cached system.
-- **A.getKValue: key: rawCached** : get cache in Redis and cached system.
+- **A.getKValue: key: rawCached: mustClear** : get cache in Redis and cached system, mustClear means clear this cached after being read.
 
 
 #### Adjust Object I/O
