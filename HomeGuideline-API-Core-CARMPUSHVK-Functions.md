@@ -341,8 +341,8 @@ Operator should be, + - * / % ^ << >> | max min ceil floor log exp sqrt rt.
 ### File API
 #### File Interract
 - **A.writeFile: filePath: fileContent: mode=override** :
-- **A.readFile: filePath: mode='stream': defValue** : read file in location.
-- **A.pipeFile: filePath: defValue** : pipe file from location ($Res/ : for Resource folder in root src).
+- **A.readFile: filePath: mode='stream': defValue: contentRange:** : read file in location, contentRange is {start, end}
+- **A.pipeFile: filePath: defValue: contentRange:** : pipe file from location ($Res/ : for Resource folder in root src), contentRange is {start, end}
 - **A.createFolder: paths: recursive=false** : create folder by given path, created parent folder if not existed (recursive=true).
 - **A.readFolder: filePath: searchRegex: excepts: mode: shortInfo=true: recursive=false** : : or listFolder are same): read  folder content, mode is file, folder or any(default).
 - **A.readTreeFolder: path: searchRegex** : Read the tree of a folder.
